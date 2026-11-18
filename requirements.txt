@@ -1,0 +1,9 @@
+# Bibliotecas de Python usadas (se instalan con: py -3.12 -m pip install -r requirements.txt)
+# Las versiones exactas todavia no estan fijadas: completar con `py -3.12 -m pip freeze`
+opencv-python
+mediapipe
+numpy
+scikit-learn
+joblib
+matplotlib
+pyserial

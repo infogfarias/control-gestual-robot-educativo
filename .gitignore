@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Modelo de MediaPipe: prueba_camara.py lo descarga solo la primera vez
+hand_landmarker.task
+
+# Windows
+Thumbs.db
+desktop.ini
