@@ -39,6 +39,11 @@ codigo_python/
 microbit/
   microbit_puente.ts / .hex         placa conectada por USB a la computadora
   microbit_robot.ts / .hex          placa montada en el robot
+documentacion/
+  documento_tecnico.md              instalación, estructura de carpetas, programas y conexiones
+  tutorial.md                       paso a paso para mover el robot con gestos
+  lista_de_materiales_y_costo.md    materiales y costo referencial
+  fig_sistema.png                   figura del documento técnico
 ```
 
 Los programas de Python leen y escriben sus archivos (`muestras_gestos.csv`, `modelo_gestos.joblib`) **en la misma carpeta donde están los `.py`**; por eso se ejecutan siempre desde `codigo_python/`. Con el modelo ya incluido, `reconocer_en_vivo.py` se puede ejecutar sin reentrenar.
@@ -47,6 +52,14 @@ Los programas de Python leen y escriben sus archivos (`muestras_gestos.csv`, `mo
 
 - `muestras_gestos.csv`: una fila por muestra. Columnas `toma`, `gesto`, `lateralidad` y `f0` a `f62` (los 63 valores del vector: 21 puntos con x, y, z, con la muñeca en el origen y la escala normalizada por la distancia muñeca–base del dedo medio). No contiene imágenes. Una "toma" es una grabación continua de un gesto (40 muestras).
 - `registro_vivo_AAAAMMDD_HHMMSS.csv`: una fila por cuadro de video. Columnas `t_s`, `gesto_cuadro`, `confianza`, `comando`, `cambio`, `ms_mediapipe`, `ms_clasificador` y `ms_cuadro_total`. **No** incluye el gesto que la persona estaba haciendo realmente, así que sirve para tiempos, pero no para medir exactitud.
+
+## Documentación para replicar el sistema
+
+La carpeta `documentacion/` explica cómo reproducir el prototipo:
+
+- [`tutorial.md`](documentacion/tutorial.md): paso a paso para mover el robot con la mano, desde instalar Python hasta la prueba completa.
+- [`documento_tecnico.md`](documentacion/documento_tecnico.md): cómo está instalado, por qué los programas y datos van en una sola carpeta, qué programas existen y cómo se conectan.
+- [`lista_de_materiales_y_costo.md`](documentacion/lista_de_materiales_y_costo.md): materiales y costo referencial.
 
 ## Requisitos
 
@@ -121,5 +134,6 @@ Estos tiempos son de procesamiento por cuadro; **no son la latencia de extremo a
 
 - Ampliar las tomas por gesto, con más variedad de condiciones, y volver a evaluar.
 - Definir y medir la latencia de extremo a extremo y la robustez.
-- Fijar las versiones exactas de las bibliotecas en `requirements.txt`.
+- Fijar las versiones exactas de las bibliotecas en `requirements.txt` y completar los datos pendientes del documento técnico (sección 9).
+- Verificar la disponibilidad local de los componentes y actualizar los precios.
 - Elegir la licencia.
