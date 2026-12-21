@@ -27,7 +27,7 @@ GESTOS = {
 }
 
 # Lateralidad aceptada. OJO: la etiqueta que da MediaPipe depende de la camara y
-# del espejado. En la Sargas la MANO DERECHA REAL se reporta como "Left",
+# del espejado. En la laptop de desarrollo la MANO DERECHA REAL se reporta como "Left",
 # por eso el valor es "Left". En otra computadora puede ser "Right": se verifica
 # mostrando cada mano a la camara (captura_gestos.py dice "mano derecha
 # detectada" cuando la mano aceptada es la que se esta mostrando).

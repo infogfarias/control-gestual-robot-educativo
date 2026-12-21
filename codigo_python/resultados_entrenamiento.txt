@@ -1,50 +1,49 @@
-Muestras: 920   Tomas: 23   Clases: ['avanzar', 'detener', 'girar_derecha', 'girar_izquierda', 'ninguna', 'retroceder']
-  avanzar          muestras:  120   tomas: 3
-  detener          muestras:  120   tomas: 3
-  girar_derecha    muestras:  120   tomas: 3
-  girar_izquierda  muestras:  120   tomas: 3
-  ninguna          muestras:  320   tomas: 8
-  retroceder       muestras:  120   tomas: 3
-AVISO: pocas muestras o tomas en ['avanzar', 'detener', 'girar_derecha', 'girar_izquierda', 'retroceder']; los resultados pueden ser poco confiables.
+Muestras: 3080   Tomas: 77   Clases: ['avanzar', 'detener', 'girar_derecha', 'girar_izquierda', 'ninguna', 'retroceder']
+  avanzar          muestras:  520   tomas: 13
+  detener          muestras:  520   tomas: 13
+  girar_derecha    muestras:  520   tomas: 13
+  girar_izquierda  muestras:  520   tomas: 13
+  ninguna          muestras:  480   tomas: 12
+  retroceder       muestras:  520   tomas: 13
 
-Validacion cruzada agrupada por toma: 3 pliegues
+Validacion cruzada agrupada por toma: 5 pliegues
 
-SVM (RBF): exactitud 79.3%   F1 macro 76.9%   por pliegue: ['87%', '70%', '82%']
-MLP (64-32): exactitud 74.8%   F1 macro 73.4%   por pliegue: ['84%', '62%', '79%']
+SVM (RBF): exactitud 93.0%   F1 macro 92.8%   por pliegue: ['88%', '96%', '90%', '96%', '96%']
+MLP (64-32): exactitud 93.9%   F1 macro 93.7%   por pliegue: ['94%', '95%', '89%', '96%', '94%']
 
-Mejor modelo (F1 macro): SVM (RBF)
+Mejor modelo (F1 macro): MLP (64-32)
 
                  precision    recall  f1-score   support
 
-        avanzar       0.98      0.84      0.91       120
-        detener       0.58      0.89      0.70       120
-  girar_derecha       0.76      0.67      0.71       120
-girar_izquierda       1.00      0.34      0.51       120
-        ninguna       0.80      0.88      0.84       320
-     retroceder       0.91      1.00      0.95       120
+        avanzar       0.99      0.97      0.98       520
+        detener       0.88      1.00      0.94       520
+  girar_derecha       0.96      0.96      0.96       520
+girar_izquierda       1.00      0.85      0.92       520
+        ninguna       0.84      0.85      0.85       480
+     retroceder       0.98      1.00      0.99       520
 
-       accuracy                           0.79       920
-      macro avg       0.84      0.77      0.77       920
-   weighted avg       0.83      0.79      0.78       920
+       accuracy                           0.94      3080
+      macro avg       0.94      0.94      0.94      3080
+   weighted avg       0.94      0.94      0.94      3080
 
 Matriz de confusion (filas = gesto real, columnas = predicho):
                     avanzar   detener girar_der girar_izq   ninguna retrocede
-avanzar                 101         0         0         0        19         0
-detener                   0       107         0         0        13         0
-girar_derecha             0         0        80         0        40         0
-girar_izquierda           0        79         0        41         0         0
-ninguna                   2         0        25         0       281        12
-retroceder                0         0         0         0         0       120
+avanzar                 505         0         1         0        14         0
+detener                   0       518         0         2         0         0
+girar_derecha             0         0       499         0        21         0
+girar_izquierda           0        38         0       442        40         0
+ninguna                   7        32        19         0       409        13
+retroceder                0         0         1         0         1       518
 
 Tomas con peor resultado (exactitud, muestras, gesto):
-  toma  13  girar_derecha        0%   40 muestras  (la confunde con 'ninguna')
-  toma  11  girar_izquierda      0%   40 muestras  (la confunde con 'detener')
-  toma  10  girar_izquierda      2%   40 muestras  (la confunde con 'detener')
-  toma   3  avanzar             52%   40 muestras  (la confunde con 'ninguna')
-  toma   6  detener             68%   40 muestras  (la confunde con 'ninguna')
-  toma  21  ninguna             68%   40 muestras  (la confunde con 'girar_derecha')
-  toma  17  ninguna             70%   40 muestras  (la confunde con 'retroceder')
-  toma  22  ninguna             70%   40 muestras  (la confunde con 'girar_derecha')
-  -> 8 de 23 tomas por debajo de 90%
+  toma  35  girar_izquierda      0%   40 muestras  (la confunde con 'ninguna')
+  toma  11  girar_izquierda     25%   40 muestras  (la confunde con 'detener')
+  toma  20  ninguna             28%   40 muestras  (la confunde con 'detener')
+  toma  13  girar_derecha       48%   40 muestras  (la confunde con 'ninguna')
+  toma  17  ninguna             68%   40 muestras  (la confunde con 'retroceder')
+  toma   2  avanzar             70%   40 muestras  (la confunde con 'ninguna')
+  toma  22  ninguna             75%   40 muestras  (la confunde con 'girar_derecha')
+  toma  37  ninguna             78%   40 muestras  (la confunde con 'avanzar')
+  -> 10 de 77 tomas por debajo de 90%
 
-Tiempo por prediccion en esta laptop: mediana 0.93 ms, p95 2.18 ms
+Tiempo por prediccion en esta laptop: mediana 0.55 ms, p95 0.65 ms

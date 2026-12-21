@@ -1,0 +1,1855 @@
+t_s,gesto_cuadro,confianza,comando,cambio,ms_mediapipe,ms_clasificador,ms_cuadro_total
+0.328,sin mano,0.000,detener,0,88.4,0.00,327.9
+0.508,sin mano,0.000,detener,0,92.2,0.00,96.1
+0.586,sin mano,0.000,detener,0,75.0,0.00,76.0
+0.662,sin mano,0.000,detener,0,70.5,0.00,71.6
+0.732,sin mano,0.000,detener,0,67.5,0.00,68.6
+0.802,sin mano,0.000,detener,0,66.8,0.00,67.7
+0.871,sin mano,0.000,detener,0,65.9,0.00,66.9
+0.943,sin mano,0.000,detener,0,66.1,0.00,68.1
+1.011,sin mano,0.000,detener,0,65.8,0.00,66.7
+1.079,sin mano,0.000,detener,0,65.0,0.00,65.9
+1.150,sin mano,0.000,detener,0,65.5,0.00,66.4
+1.218,sin mano,0.000,detener,0,65.5,0.00,66.4
+1.288,sin mano,0.000,detener,0,65.2,0.00,66.1
+1.358,sin mano,0.000,detener,0,65.3,0.00,67.1
+1.426,sin mano,0.000,detener,0,64.5,0.00,65.6
+1.494,sin mano,0.000,detener,0,64.4,0.00,65.3
+1.562,sin mano,0.000,detener,0,63.3,0.00,64.1
+1.628,sin mano,0.000,detener,0,61.9,0.00,62.9
+1.693,sin mano,0.000,detener,0,61.8,0.00,62.7
+1.759,sin mano,0.000,detener,0,62.4,0.00,63.4
+1.826,sin mano,0.000,detener,0,62.7,0.00,63.9
+1.893,sin mano,0.000,detener,0,63.9,0.00,64.9
+1.960,sin mano,0.000,detener,0,62.3,0.00,63.2
+2.025,sin mano,0.000,detener,0,62.0,0.00,62.9
+2.091,sin mano,0.000,detener,0,62.8,0.00,63.7
+2.172,sin mano,0.000,detener,0,76.5,0.00,77.5
+2.239,sin mano,0.000,detener,0,61.3,0.00,63.8
+2.305,sin mano,0.000,detener,0,62.6,0.00,64.2
+2.372,sin mano,0.000,detener,0,61.7,0.00,63.0
+2.439,sin mano,0.000,detener,0,61.9,0.00,64.1
+2.505,sin mano,0.000,detener,0,61.7,0.00,63.0
+2.572,sin mano,0.000,detener,0,60.8,0.00,64.1
+2.639,sin mano,0.000,detener,0,61.7,0.00,63.0
+2.771,girar_izquierda,1.000,detener,0,119.5,8.35,129.6
+2.837,girar_izquierda,1.000,detener,0,59.5,0.85,62.8
+2.900,sin mano,0.000,detener,0,59.2,0.00,60.1
+2.966,sin mano,0.000,detener,0,61.9,0.00,62.8
+3.032,sin mano,0.000,detener,0,61.7,0.00,62.6
+3.099,sin mano,0.000,detener,0,64.1,0.00,65.0
+3.165,sin mano,0.000,detener,0,62.9,0.00,63.8
+3.232,sin mano,0.000,detener,0,62.2,0.00,63.1
+3.357,ninguna,0.530,detener,0,120.6,0.88,122.6
+3.420,girar_izquierda,0.929,detener,0,58.2,0.82,60.2
+3.484,girar_izquierda,0.648,detener,0,58.0,0.88,60.5
+3.546,ninguna,0.804,detener,0,58.0,0.80,60.0
+3.609,ninguna,0.795,detener,0,58.3,0.81,60.3
+3.672,ninguna,0.987,detener,0,58.6,0.84,60.6
+3.736,ninguna,0.893,detener,0,58.2,0.84,61.6
+3.799,ninguna,0.994,detener,0,58.2,0.79,60.1
+3.862,ninguna,0.998,detener,0,58.8,0.83,60.9
+3.926,ninguna,0.998,detener,0,59.1,0.82,61.1
+3.989,ninguna,0.997,detener,0,58.4,0.80,60.4
+4.051,ninguna,0.982,detener,0,57.9,0.80,60.3
+4.115,ninguna,0.989,detener,0,58.3,0.80,60.3
+4.194,ninguna,0.992,detener,0,73.0,0.93,75.1
+4.256,ninguna,0.984,detener,0,58.6,0.93,60.8
+4.321,ninguna,0.986,detener,0,58.8,0.79,60.8
+4.387,ninguna,0.983,detener,0,60.4,0.87,63.1
+4.451,ninguna,0.992,detener,0,59.9,0.82,61.9
+4.515,ninguna,0.993,detener,0,58.7,0.81,60.7
+4.580,ninguna,0.994,detener,0,60.7,0.82,62.7
+4.643,ninguna,0.988,detener,0,59.4,0.81,61.4
+4.708,ninguna,0.988,detener,0,59.5,0.82,61.5
+4.771,ninguna,0.945,detener,0,58.7,0.80,60.7
+4.836,ninguna,0.809,detener,0,58.7,0.84,61.1
+4.901,ninguna,0.922,detener,0,58.5,0.81,61.0
+4.964,ninguna,0.612,detener,0,58.7,0.85,60.7
+5.027,girar_izquierda,0.863,detener,0,58.7,0.82,60.7
+5.091,girar_izquierda,0.892,detener,0,59.2,0.91,61.3
+5.154,girar_izquierda,0.922,detener,0,58.2,0.86,60.3
+5.223,girar_izquierda,0.920,girar_izquierda,1,58.2,0.83,66.2
+5.290,girar_izquierda,0.993,girar_izquierda,0,60.9,0.83,63.0
+5.353,girar_izquierda,1.000,girar_izquierda,0,59.4,0.80,61.5
+5.418,girar_izquierda,0.998,girar_izquierda,0,58.5,0.79,61.2
+5.483,girar_izquierda,0.998,girar_izquierda,0,59.0,0.81,61.0
+5.545,girar_izquierda,0.994,girar_izquierda,0,58.0,0.82,60.1
+5.609,girar_izquierda,0.997,girar_izquierda,0,58.9,0.82,61.0
+5.672,girar_izquierda,0.999,girar_izquierda,0,58.8,0.80,60.7
+5.736,girar_izquierda,1.000,girar_izquierda,0,59.2,0.82,61.2
+5.800,girar_izquierda,0.999,girar_izquierda,0,58.2,0.82,60.8
+5.864,girar_izquierda,1.000,girar_izquierda,0,59.7,0.81,61.7
+5.929,girar_izquierda,1.000,girar_izquierda,0,58.7,0.82,60.8
+5.993,girar_izquierda,1.000,girar_izquierda,0,59.8,0.82,61.8
+6.057,girar_izquierda,1.000,girar_izquierda,0,58.4,0.88,60.6
+6.121,girar_izquierda,1.000,girar_izquierda,0,59.0,0.81,61.0
+6.184,sin mano,0.000,girar_izquierda,0,58.4,0.00,60.1
+6.249,sin mano,0.000,girar_izquierda,0,62.2,0.00,63.1
+6.372,sin mano,0.000,girar_izquierda,0,119.5,0.00,120.4
+6.439,sin mano,0.000,detener,1,61.9,0.00,63.0
+6.506,sin mano,0.000,detener,0,63.1,0.00,64.5
+6.571,sin mano,0.000,detener,0,61.5,0.00,62.4
+6.637,sin mano,0.000,detener,0,61.1,0.00,62.5
+6.702,sin mano,0.000,detener,0,61.1,0.00,62.6
+6.766,sin mano,0.000,detener,0,60.8,0.00,61.7
+6.832,sin mano,0.000,detener,0,61.7,0.00,62.7
+6.898,sin mano,0.000,detener,0,62.6,0.00,63.5
+6.963,sin mano,0.000,detener,0,61.2,0.00,62.1
+7.029,sin mano,0.000,detener,0,62.2,0.00,63.1
+7.095,sin mano,0.000,detener,0,62.4,0.00,63.3
+7.173,sin mano,0.000,detener,0,73.4,0.00,74.3
+7.241,sin mano,0.000,detener,0,64.7,0.00,65.6
+7.309,sin mano,0.000,detener,0,64.3,0.00,65.4
+7.379,sin mano,0.000,detener,0,65.6,0.00,66.6
+7.446,sin mano,0.000,detener,0,64.3,0.00,65.2
+7.517,sin mano,0.000,detener,0,65.8,0.00,66.8
+7.586,sin mano,0.000,detener,0,65.3,0.00,66.3
+7.651,sin mano,0.000,detener,0,61.9,0.00,62.8
+7.716,sin mano,0.000,detener,0,61.9,0.00,62.8
+7.781,sin mano,0.000,detener,0,60.8,0.00,61.7
+7.905,sin mano,0.000,detener,0,118.8,0.00,119.7
+8.026,sin mano,0.000,detener,0,118.3,0.00,119.2
+8.091,sin mano,0.000,detener,0,61.5,0.00,62.4
+8.157,sin mano,0.000,detener,0,62.0,0.00,63.0
+8.223,sin mano,0.000,detener,0,62.6,0.00,63.5
+8.289,sin mano,0.000,detener,0,62.1,0.00,63.0
+8.413,ninguna,0.998,detener,0,118.8,1.07,121.1
+8.476,ninguna,0.848,detener,0,58.7,0.82,60.8
+8.540,ninguna,1.000,detener,0,58.3,0.81,60.3
+8.603,sin mano,0.000,detener,0,59.1,0.00,60.1
+8.728,ninguna,1.000,detener,0,119.0,0.84,121.3
+8.792,ninguna,1.000,detener,0,58.5,0.81,60.8
+8.855,ninguna,1.000,detener,0,58.3,0.80,60.3
+8.919,ninguna,1.000,detener,0,58.7,0.81,60.7
+8.982,ninguna,1.000,detener,0,57.8,0.81,60.3
+9.047,ninguna,1.000,detener,0,60.4,0.80,62.4
+9.111,ninguna,1.000,detener,0,58.2,0.81,60.2
+9.180,ninguna,1.000,detener,0,64.3,0.82,66.4
+9.243,ninguna,1.000,detener,0,58.9,0.93,61.0
+9.313,ninguna,1.000,detener,0,64.7,1.03,67.0
+9.389,ninguna,1.000,detener,0,70.8,1.29,73.7
+9.457,ninguna,1.000,detener,0,63.1,0.87,65.3
+9.522,ninguna,1.000,detener,0,59.3,0.82,61.4
+9.586,ninguna,1.000,detener,0,59.1,0.80,61.2
+9.651,ninguna,1.000,detener,0,57.6,0.80,61.4
+9.715,ninguna,1.000,detener,0,58.5,0.82,60.5
+9.778,ninguna,1.000,detener,0,58.5,0.82,60.6
+9.842,ninguna,1.000,detener,0,59.9,0.81,61.9
+9.906,ninguna,1.000,detener,0,58.1,0.84,60.1
+9.969,ninguna,1.000,detener,0,58.4,0.82,60.5
+10.032,ninguna,1.000,detener,0,58.1,0.81,60.4
+10.096,ninguna,1.000,detener,0,59.5,0.81,61.4
+10.158,sin mano,0.000,detener,0,58.6,0.00,59.5
+10.283,ninguna,0.995,detener,0,120.0,0.80,122.0
+10.346,ninguna,0.999,detener,0,58.9,0.80,60.9
+10.409,sin mano,0.000,detener,0,58.7,0.00,59.6
+10.475,sin mano,0.000,detener,0,62.6,0.00,63.5
+10.598,sin mano,0.000,detener,0,119.1,0.00,120.0
+10.663,sin mano,0.000,detener,0,61.6,0.00,62.5
+10.729,sin mano,0.000,detener,0,62.0,0.00,63.0
+10.794,sin mano,0.000,detener,0,61.6,0.00,62.5
+10.859,sin mano,0.000,detener,0,61.3,0.00,62.6
+10.925,sin mano,0.000,detener,0,62.0,0.00,62.9
+10.991,sin mano,0.000,detener,0,61.6,0.00,62.5
+11.057,sin mano,0.000,detener,0,62.5,0.00,63.4
+11.124,sin mano,0.000,detener,0,63.3,0.00,64.3
+11.200,sin mano,0.000,detener,0,72.9,0.00,73.8
+11.266,sin mano,0.000,detener,0,61.8,0.00,62.7
+11.331,sin mano,0.000,detener,0,61.1,0.00,62.1
+11.397,sin mano,0.000,detener,0,62.2,0.00,63.1
+11.463,sin mano,0.000,detener,0,62.4,0.00,63.4
+11.529,sin mano,0.000,detener,0,62.0,0.00,63.0
+11.594,sin mano,0.000,detener,0,61.7,0.00,62.6
+11.660,sin mano,0.000,detener,0,62.4,0.00,63.4
+11.725,sin mano,0.000,detener,0,61.7,0.00,62.7
+11.792,sin mano,0.000,detener,0,62.4,0.00,63.4
+11.858,sin mano,0.000,detener,0,62.6,0.00,63.5
+11.924,sin mano,0.000,detener,0,62.2,0.00,63.1
+11.991,sin mano,0.000,detener,0,62.7,0.00,63.6
+12.057,sin mano,0.000,detener,0,62.6,0.00,63.5
+12.123,sin mano,0.000,detener,0,62.6,0.00,63.6
+12.189,sin mano,0.000,detener,0,62.5,0.00,63.4
+12.256,sin mano,0.000,detener,0,63.6,0.00,64.5
+12.321,sin mano,0.000,detener,0,62.0,0.00,62.9
+12.388,sin mano,0.000,detener,0,62.2,0.00,63.1
+12.454,sin mano,0.000,detener,0,62.5,0.00,63.4
+12.521,sin mano,0.000,detener,0,63.6,0.00,64.5
+12.587,sin mano,0.000,detener,0,62.3,0.00,63.3
+12.652,sin mano,0.000,detener,0,61.9,0.00,62.8
+12.718,sin mano,0.000,detener,0,61.6,0.00,62.8
+12.784,sin mano,0.000,detener,0,61.5,0.00,62.9
+12.851,sin mano,0.000,detener,0,61.2,0.00,63.1
+12.917,sin mano,0.000,detener,0,61.7,0.00,63.1
+13.040,sin mano,0.000,detener,0,119.7,0.00,120.6
+13.107,sin mano,0.000,detener,0,62.6,0.00,63.8
+13.240,sin mano,0.000,detener,0,129.9,0.00,130.8
+13.364,ninguna,1.000,detener,0,119.4,0.80,121.7
+13.428,ninguna,1.000,detener,0,58.6,0.82,60.6
+13.491,ninguna,1.000,detener,0,58.6,0.82,60.6
+13.554,ninguna,1.000,detener,0,58.7,0.96,60.9
+13.619,ninguna,1.000,detener,0,59.5,0.80,61.5
+13.682,ninguna,0.999,detener,0,57.4,0.80,59.8
+13.745,ninguna,1.000,detener,0,58.0,0.80,60.3
+13.808,ninguna,1.000,detener,0,58.5,0.84,60.5
+13.872,ninguna,1.000,detener,0,58.9,0.80,60.9
+13.937,ninguna,1.000,detener,0,59.1,0.84,61.5
+14.001,ninguna,0.999,detener,0,58.3,0.81,60.3
+14.064,ninguna,1.000,detener,0,58.0,0.80,60.4
+14.127,ninguna,1.000,detener,0,57.8,1.01,60.1
+14.190,ninguna,0.997,detener,0,58.6,0.83,60.7
+14.255,ninguna,0.999,detener,0,58.7,1.45,61.4
+14.318,ninguna,0.989,detener,0,58.7,0.80,60.7
+14.383,ninguna,0.995,detener,0,57.4,0.83,61.2
+14.446,ninguna,0.997,detener,0,58.2,0.85,60.2
+14.510,ninguna,0.998,detener,0,59.1,1.00,61.3
+14.573,ninguna,0.995,detener,0,58.0,0.80,60.0
+14.636,ninguna,0.999,detener,0,58.5,0.83,60.5
+14.699,ninguna,0.999,detener,0,57.9,0.82,60.3
+14.762,ninguna,1.000,detener,0,58.2,0.81,60.2
+14.826,ninguna,1.000,detener,0,59.0,0.83,61.3
+14.890,ninguna,1.000,detener,0,59.1,0.80,61.1
+14.953,ninguna,1.000,detener,0,58.5,0.80,60.5
+15.017,ninguna,1.000,detener,0,58.6,0.80,60.7
+15.082,ninguna,0.999,detener,0,58.3,0.81,62.1
+15.145,ninguna,0.999,detener,0,58.7,0.80,60.7
+15.220,ninguna,0.999,detener,0,69.3,0.83,71.4
+15.284,ninguna,1.000,detener,0,58.5,0.80,60.6
+15.347,ninguna,1.000,detener,0,57.3,0.91,60.8
+15.410,ninguna,1.000,detener,0,58.6,0.80,60.5
+15.474,ninguna,1.000,detener,0,59.1,0.85,61.2
+15.537,ninguna,1.000,detener,0,58.1,0.93,60.2
+15.600,ninguna,1.000,detener,0,58.1,0.83,60.1
+15.663,ninguna,1.000,detener,0,57.7,0.82,60.5
+15.728,ninguna,1.000,detener,0,58.9,0.86,61.1
+15.790,ninguna,1.000,detener,0,58.8,0.80,60.9
+15.854,ninguna,1.000,detener,0,57.9,0.91,60.0
+15.917,ninguna,1.000,detener,0,58.2,1.08,60.5
+15.981,ninguna,1.000,detener,0,58.2,1.04,60.9
+16.044,ninguna,1.000,detener,0,57.7,0.79,59.7
+16.108,ninguna,1.000,detener,0,58.8,0.80,60.7
+16.172,ninguna,1.000,detener,0,58.2,0.83,60.6
+16.236,ninguna,1.000,detener,0,58.0,0.81,60.0
+16.299,ninguna,1.000,detener,0,58.9,0.81,62.1
+16.361,ninguna,1.000,detener,0,58.2,0.82,60.2
+16.424,ninguna,1.000,detener,0,58.7,0.81,60.7
+16.487,ninguna,1.000,detener,0,58.7,0.87,60.9
+16.551,ninguna,0.999,detener,0,58.3,0.83,60.3
+16.614,ninguna,0.998,detener,0,58.1,0.81,60.6
+16.677,ninguna,1.000,detener,0,58.6,0.82,60.6
+16.740,ninguna,1.000,detener,0,58.2,0.82,60.2
+16.804,ninguna,0.999,detener,0,58.9,0.98,61.0
+16.867,ninguna,0.999,detener,0,58.3,0.81,60.3
+16.931,ninguna,1.000,detener,0,57.8,0.81,61.3
+16.994,ninguna,1.000,detener,0,58.6,0.80,60.6
+17.058,ninguna,1.000,detener,0,58.3,0.80,60.2
+17.121,ninguna,1.000,detener,0,58.2,0.84,60.3
+17.193,ninguna,1.000,detener,0,67.4,0.80,69.3
+17.257,ninguna,1.000,detener,0,59.1,0.83,61.1
+17.320,ninguna,1.000,detener,0,58.4,0.83,60.8
+17.384,ninguna,1.000,detener,0,58.4,0.81,60.5
+17.447,ninguna,1.000,detener,0,58.3,0.81,60.7
+17.510,ninguna,1.000,detener,0,58.3,0.84,60.6
+17.574,ninguna,1.000,detener,0,58.2,0.83,60.2
+17.637,ninguna,1.000,detener,0,58.6,0.84,60.7
+17.701,ninguna,0.996,detener,0,59.0,0.82,61.1
+17.765,ninguna,0.989,detener,0,58.0,0.79,61.7
+17.830,ninguna,0.602,detener,0,58.8,0.82,61.1
+17.893,girar_izquierda,0.999,detener,0,58.5,0.79,60.5
+17.956,girar_izquierda,0.909,detener,0,59.1,0.83,61.1
+18.020,girar_izquierda,0.998,detener,0,59.0,0.91,61.1
+18.084,girar_izquierda,1.000,girar_izquierda,1,59.3,0.80,61.4
+18.149,sin mano,0.000,girar_izquierda,0,61.3,0.00,62.3
+18.214,sin mano,0.000,girar_izquierda,0,61.6,0.00,62.8
+18.281,sin mano,0.000,girar_izquierda,0,62.9,0.00,63.8
+18.348,sin mano,0.000,detener,1,61.9,0.00,63.0
+18.415,sin mano,0.000,detener,0,63.1,0.00,64.1
+18.481,sin mano,0.000,detener,0,62.3,0.00,63.2
+18.546,sin mano,0.000,detener,0,61.7,0.00,62.6
+18.611,sin mano,0.000,detener,0,61.5,0.00,62.4
+18.677,sin mano,0.000,detener,0,62.1,0.00,63.0
+18.742,sin mano,0.000,detener,0,61.4,0.00,62.3
+18.807,sin mano,0.000,detener,0,61.5,0.00,62.4
+18.872,sin mano,0.000,detener,0,61.0,0.00,61.9
+18.937,sin mano,0.000,detener,0,62.0,0.00,62.9
+19.004,sin mano,0.000,detener,0,62.1,0.00,63.1
+19.070,sin mano,0.000,detener,0,62.2,0.00,63.2
+19.135,sin mano,0.000,detener,0,61.9,0.00,62.8
+19.201,sin mano,0.000,detener,0,62.0,0.00,62.9
+19.267,sin mano,0.000,detener,0,62.1,0.00,63.0
+19.333,sin mano,0.000,detener,0,60.9,0.00,62.2
+19.398,sin mano,0.000,detener,0,61.3,0.00,62.6
+19.464,sin mano,0.000,detener,0,62.2,0.00,63.1
+19.529,sin mano,0.000,detener,0,61.9,0.00,62.8
+19.594,sin mano,0.000,detener,0,61.0,0.00,61.9
+19.660,sin mano,0.000,detener,0,61.3,0.00,62.3
+19.726,sin mano,0.000,detener,0,62.5,0.00,63.4
+19.791,sin mano,0.000,detener,0,61.5,0.00,62.4
+19.857,sin mano,0.000,detener,0,61.8,0.00,62.7
+19.922,sin mano,0.000,detener,0,62.4,0.00,63.3
+19.988,sin mano,0.000,detener,0,62.1,0.00,63.0
+20.054,sin mano,0.000,detener,0,61.8,0.00,62.8
+20.120,sin mano,0.000,detener,0,62.1,0.00,63.0
+20.186,sin mano,0.000,detener,0,62.1,0.00,63.0
+20.251,sin mano,0.000,detener,0,61.7,0.00,62.6
+20.318,sin mano,0.000,detener,0,62.7,0.00,63.6
+20.383,sin mano,0.000,detener,0,61.5,0.00,62.8
+20.450,sin mano,0.000,detener,0,62.4,0.00,63.3
+20.515,sin mano,0.000,detener,0,61.4,0.00,62.6
+20.580,sin mano,0.000,detener,0,60.7,0.00,62.3
+20.645,sin mano,0.000,detener,0,61.4,0.00,62.6
+20.712,sin mano,0.000,detener,0,62.1,0.00,63.0
+20.777,sin mano,0.000,detener,0,61.8,0.00,62.6
+20.842,sin mano,0.000,detener,0,61.6,0.00,62.5
+20.908,sin mano,0.000,detener,0,62.0,0.00,63.0
+20.974,sin mano,0.000,detener,0,62.6,0.00,63.5
+21.040,sin mano,0.000,detener,0,62.1,0.00,63.0
+21.107,sin mano,0.000,detener,0,63.9,0.00,64.8
+21.173,sin mano,0.000,detener,0,61.4,0.00,62.3
+21.249,sin mano,0.000,detener,0,70.5,0.00,73.6
+21.315,sin mano,0.000,detener,0,59.9,0.00,63.1
+21.380,sin mano,0.000,detener,0,61.0,0.00,62.4
+21.445,sin mano,0.000,detener,0,61.5,0.00,62.4
+21.510,sin mano,0.000,detener,0,61.4,0.00,62.3
+21.575,sin mano,0.000,detener,0,61.8,0.00,62.7
+21.642,sin mano,0.000,detener,0,62.1,0.00,63.0
+21.707,sin mano,0.000,detener,0,61.9,0.00,62.9
+21.773,sin mano,0.000,detener,0,62.3,0.00,63.2
+21.839,sin mano,0.000,detener,0,62.4,0.00,63.3
+21.905,sin mano,0.000,detener,0,61.6,0.00,62.5
+21.970,sin mano,0.000,detener,0,61.5,0.00,62.4
+22.036,sin mano,0.000,detener,0,62.5,0.00,63.4
+22.101,sin mano,0.000,detener,0,61.7,0.00,62.6
+22.167,sin mano,0.000,detener,0,61.9,0.00,62.8
+22.233,sin mano,0.000,detener,0,61.8,0.00,62.7
+22.299,sin mano,0.000,detener,0,61.8,0.00,63.1
+22.365,sin mano,0.000,detener,0,62.2,0.00,63.6
+22.430,sin mano,0.000,detener,0,60.6,0.00,62.2
+22.554,ninguna,0.584,detener,0,118.8,0.91,120.9
+22.617,ninguna,0.865,detener,0,58.6,0.96,60.8
+22.682,ninguna,1.000,detener,0,58.8,0.81,60.9
+22.746,ninguna,0.999,detener,0,58.1,0.81,61.0
+22.808,mano izquierda (ignorada),0.000,detener,0,57.9,0.00,59.0
+22.870,mano izquierda (ignorada),0.000,detener,0,58.8,0.00,59.8
+22.934,ninguna,0.990,detener,0,58.8,0.86,60.8
+22.997,sin mano,0.000,detener,0,58.1,0.00,59.1
+23.120,ninguna,1.000,detener,0,118.7,0.80,120.8
+23.183,ninguna,1.000,detener,0,58.8,0.83,60.9
+23.261,ninguna,1.000,detener,0,71.9,0.80,73.9
+23.324,ninguna,1.000,detener,0,58.2,0.81,60.2
+23.388,ninguna,1.000,detener,0,59.0,0.81,61.0
+23.450,ninguna,1.000,detener,0,58.1,0.83,60.2
+23.512,ninguna,1.000,detener,0,57.1,0.81,59.5
+23.576,ninguna,1.000,detener,0,59.1,0.81,61.4
+23.639,ninguna,1.000,detener,0,58.9,0.79,60.9
+23.703,ninguna,1.000,detener,0,58.9,0.81,60.9
+23.767,ninguna,1.000,detener,0,59.0,0.90,61.1
+23.831,ninguna,1.000,detener,0,59.1,0.81,61.1
+23.896,ninguna,1.000,detener,0,59.5,0.83,62.3
+23.960,ninguna,1.000,detener,0,59.2,0.81,61.2
+24.025,ninguna,1.000,detener,0,60.2,0.95,62.4
+24.092,ninguna,1.000,detener,0,62.3,0.93,64.5
+24.161,ninguna,1.000,detener,0,63.0,0.90,65.3
+24.236,ninguna,1.000,detener,0,70.0,0.88,72.2
+24.300,ninguna,1.000,detener,0,59.5,0.81,61.6
+24.365,ninguna,1.000,detener,0,58.9,0.81,61.1
+24.428,ninguna,1.000,detener,0,58.4,0.80,60.9
+24.492,ninguna,1.000,detener,0,58.7,0.82,60.7
+24.555,ninguna,1.000,detener,0,57.9,0.80,59.8
+24.620,ninguna,1.000,detener,0,59.1,0.81,61.1
+24.684,ninguna,1.000,detener,0,58.6,0.98,61.1
+24.748,ninguna,1.000,detener,0,58.5,0.81,60.5
+24.811,ninguna,1.000,detener,0,57.4,0.79,59.7
+24.875,ninguna,1.000,detener,0,58.8,0.79,60.8
+24.939,ninguna,1.000,detener,0,58.2,0.82,60.3
+25.002,ninguna,1.000,detener,0,58.1,0.82,60.1
+25.065,ninguna,1.000,detener,0,58.7,0.79,60.8
+25.129,ninguna,1.000,detener,0,58.3,0.84,62.1
+25.194,ninguna,1.000,detener,0,58.7,0.81,61.1
+25.264,ninguna,1.000,detener,0,65.7,0.82,67.8
+25.328,ninguna,1.000,detener,0,57.3,0.83,59.7
+25.391,ninguna,1.000,detener,0,58.5,0.81,60.7
+25.455,ninguna,1.000,detener,0,58.4,0.83,60.4
+25.519,ninguna,1.000,detener,0,59.1,0.79,61.1
+25.581,ninguna,1.000,detener,0,57.7,0.96,59.8
+25.645,ninguna,1.000,detener,0,57.7,0.79,60.2
+25.708,ninguna,1.000,detener,0,58.7,0.79,60.7
+25.771,ninguna,1.000,detener,0,57.7,0.80,59.7
+25.835,ninguna,1.000,detener,0,58.6,0.84,60.6
+25.898,ninguna,1.000,detener,0,58.9,0.82,60.9
+25.961,ninguna,1.000,detener,0,58.3,0.81,60.5
+26.025,ninguna,0.989,detener,0,59.6,0.80,61.7
+26.089,ninguna,0.827,detener,0,58.5,0.81,60.6
+26.152,ninguna,0.898,detener,0,58.7,0.83,60.8
+26.217,ninguna,0.967,detener,0,59.5,0.88,61.7
+26.289,ninguna,0.653,detener,0,65.3,0.82,68.3
+26.354,girar_izquierda,0.883,detener,0,59.2,0.81,61.2
+26.418,girar_izquierda,1.000,detener,0,59.2,0.82,61.1
+26.488,girar_izquierda,0.992,detener,0,65.3,0.83,67.3
+26.551,detener,0.607,detener,0,58.6,0.84,60.6
+26.612,sin mano,0.000,detener,0,57.9,0.00,58.8
+26.680,sin mano,0.000,detener,0,61.2,0.00,64.0
+26.745,sin mano,0.000,detener,0,61.2,0.00,62.8
+26.811,sin mano,0.000,detener,0,61.3,0.00,62.6
+26.875,sin mano,0.000,detener,0,61.0,0.00,61.9
+26.941,sin mano,0.000,detener,0,61.3,0.00,62.2
+27.007,sin mano,0.000,detener,0,62.1,0.00,63.0
+27.072,sin mano,0.000,detener,0,61.3,0.00,62.2
+27.138,sin mano,0.000,detener,0,62.5,0.00,63.4
+27.204,sin mano,0.000,detener,0,62.4,0.00,63.7
+27.271,sin mano,0.000,detener,0,62.5,0.00,63.4
+27.336,sin mano,0.000,detener,0,61.9,0.00,62.8
+27.402,sin mano,0.000,detener,0,62.4,0.00,63.3
+27.468,sin mano,0.000,detener,0,62.1,0.00,63.1
+27.533,sin mano,0.000,detener,0,61.8,0.00,62.7
+27.600,sin mano,0.000,detener,0,62.1,0.00,63.1
+27.665,sin mano,0.000,detener,0,61.7,0.00,62.8
+27.731,sin mano,0.000,detener,0,62.3,0.00,63.3
+27.796,sin mano,0.000,detener,0,60.9,0.00,62.1
+27.862,sin mano,0.000,detener,0,61.6,0.00,62.9
+27.928,sin mano,0.000,detener,0,62.4,0.00,63.3
+27.993,sin mano,0.000,detener,0,61.9,0.00,62.8
+28.059,sin mano,0.000,detener,0,61.9,0.00,62.9
+28.125,sin mano,0.000,detener,0,61.8,0.00,62.7
+28.191,sin mano,0.000,detener,0,61.3,0.00,62.2
+28.267,sin mano,0.000,detener,0,72.3,0.00,73.2
+28.333,sin mano,0.000,detener,0,62.2,0.00,63.2
+28.399,sin mano,0.000,detener,0,62.5,0.00,63.4
+28.464,sin mano,0.000,detener,0,61.7,0.00,62.6
+28.530,sin mano,0.000,detener,0,61.4,0.00,62.3
+28.595,sin mano,0.000,detener,0,61.3,0.00,62.8
+28.662,sin mano,0.000,detener,0,61.0,0.00,63.5
+28.729,sin mano,0.000,detener,0,62.4,0.00,64.0
+28.795,sin mano,0.000,detener,0,62.1,0.00,63.8
+28.861,sin mano,0.000,detener,0,60.8,0.00,62.5
+28.927,sin mano,0.000,detener,0,62.0,0.00,63.2
+28.992,sin mano,0.000,detener,0,61.3,0.00,62.2
+29.058,sin mano,0.000,detener,0,62.3,0.00,63.1
+29.123,sin mano,0.000,detener,0,61.2,0.00,62.1
+29.246,sin mano,0.000,detener,0,120.0,0.00,120.9
+29.381,girar_izquierda,0.999,detener,0,129.4,0.82,131.9
+29.445,ninguna,0.947,detener,0,59.2,0.84,61.2
+29.509,detener,0.982,detener,0,58.2,0.81,60.6
+29.571,detener,0.913,detener,0,57.7,0.83,59.8
+29.634,ninguna,0.987,detener,0,58.7,0.81,60.6
+29.697,ninguna,0.646,detener,0,58.7,0.83,60.7
+29.762,ninguna,0.753,detener,0,60.1,0.82,62.1
+29.826,ninguna,0.997,detener,0,58.3,0.84,61.1
+29.889,ninguna,0.998,detener,0,58.3,0.80,60.3
+29.953,ninguna,1.000,detener,0,59.0,0.79,61.0
+30.018,ninguna,1.000,detener,0,60.1,0.96,62.3
+30.083,ninguna,1.000,detener,0,59.0,0.81,61.1
+30.147,ninguna,1.000,detener,0,58.5,0.80,60.5
+30.211,ninguna,1.000,detener,0,57.6,0.83,61.3
+30.280,ninguna,1.000,detener,0,64.3,0.83,66.3
+30.344,ninguna,1.000,detener,0,57.3,0.81,61.2
+30.408,ninguna,1.000,detener,0,59.1,0.83,61.1
+30.472,ninguna,1.000,detener,0,59.1,0.93,61.3
+30.536,ninguna,1.000,detener,0,59.3,0.92,61.4
+30.599,ninguna,1.000,detener,0,57.9,0.94,60.1
+30.661,ninguna,1.000,detener,0,57.8,0.79,59.8
+30.726,ninguna,1.000,detener,0,58.2,0.91,61.1
+30.790,ninguna,1.000,detener,0,58.6,1.05,61.2
+30.853,ninguna,1.000,detener,0,57.9,0.80,60.0
+30.916,ninguna,1.000,detener,0,57.9,0.92,60.0
+30.979,ninguna,1.000,detener,0,58.6,0.80,60.6
+31.043,ninguna,1.000,detener,0,57.4,0.80,61.0
+31.106,ninguna,1.000,detener,0,58.7,0.80,60.7
+31.170,ninguna,1.000,detener,0,58.9,0.79,60.9
+31.233,ninguna,1.000,detener,0,58.2,0.80,60.2
+31.303,ninguna,1.000,detener,0,65.3,0.84,67.3
+31.367,ninguna,1.000,detener,0,59.0,0.82,61.0
+31.430,ninguna,1.000,detener,0,58.5,0.83,60.5
+31.494,ninguna,1.000,detener,0,59.0,0.82,61.0
+31.557,ninguna,1.000,detener,0,58.7,0.82,60.7
+31.620,ninguna,1.000,detener,0,58.5,0.81,60.5
+31.684,ninguna,1.000,detener,0,59.2,0.79,61.2
+31.747,ninguna,1.000,detener,0,57.8,0.79,59.8
+31.811,ninguna,1.000,detener,0,58.4,0.82,60.6
+31.875,ninguna,1.000,detener,0,58.3,0.80,60.9
+31.939,ninguna,1.000,detener,0,58.1,0.82,60.4
+32.003,ninguna,1.000,detener,0,58.6,0.79,60.9
+32.067,ninguna,1.000,detener,0,59.1,0.88,61.2
+32.130,ninguna,1.000,detener,0,58.6,0.79,60.6
+32.193,ninguna,1.000,detener,0,58.8,0.80,60.8
+32.257,ninguna,1.000,detener,0,58.4,0.87,60.5
+32.326,ninguna,0.995,detener,0,64.6,0.80,66.5
+32.390,ninguna,0.666,detener,0,59.1,0.81,61.1
+32.453,detener,1.000,detener,0,58.2,0.79,60.1
+32.516,detener,0.808,detener,0,58.3,0.79,60.3
+32.578,girar_izquierda,0.625,detener,0,57.9,0.79,59.9
+32.642,ninguna,0.780,detener,0,58.1,0.79,60.4
+32.705,girar_izquierda,0.783,detener,0,58.6,0.83,60.6
+32.768,mano izquierda (ignorada),0.000,detener,0,59.6,0.00,60.7
+32.832,girar_izquierda,0.999,detener,0,59.4,0.84,61.4
+32.895,girar_izquierda,1.000,detener,0,58.6,0.82,60.5
+32.958,sin mano,0.000,detener,0,58.8,0.00,60.1
+33.025,sin mano,0.000,detener,0,62.5,0.00,63.7
+33.092,sin mano,0.000,detener,0,62.6,0.00,63.8
+33.156,sin mano,0.000,detener,0,61.0,0.00,62.0
+33.222,sin mano,0.000,detener,0,62.1,0.00,63.1
+33.296,sin mano,0.000,detener,0,70.0,0.00,70.9
+33.362,sin mano,0.000,detener,0,62.0,0.00,62.9
+33.427,sin mano,0.000,detener,0,61.4,0.00,62.7
+33.492,sin mano,0.000,detener,0,61.2,0.00,62.8
+33.559,sin mano,0.000,detener,0,62.1,0.00,63.0
+33.624,sin mano,0.000,detener,0,61.4,0.00,62.3
+33.690,sin mano,0.000,detener,0,62.0,0.00,62.9
+33.756,sin mano,0.000,detener,0,62.2,0.00,63.2
+33.821,sin mano,0.000,detener,0,61.6,0.00,62.5
+33.887,sin mano,0.000,detener,0,62.2,0.00,63.4
+33.953,sin mano,0.000,detener,0,62.1,0.00,63.1
+34.019,sin mano,0.000,detener,0,62.2,0.00,63.1
+34.085,sin mano,0.000,detener,0,62.4,0.00,63.4
+34.150,sin mano,0.000,detener,0,61.9,0.00,62.8
+34.218,sin mano,0.000,detener,0,63.2,0.00,64.1
+34.290,sin mano,0.000,detener,0,68.2,0.00,69.2
+34.354,sin mano,0.000,detener,0,60.9,0.00,61.8
+34.422,sin mano,0.000,detener,0,63.1,0.00,64.0
+34.487,sin mano,0.000,detener,0,61.4,0.00,62.3
+34.552,sin mano,0.000,detener,0,61.9,0.00,62.8
+34.619,sin mano,0.000,detener,0,62.3,0.00,63.4
+34.685,sin mano,0.000,detener,0,61.7,0.00,62.6
+34.751,sin mano,0.000,detener,0,62.3,0.00,63.4
+34.817,sin mano,0.000,detener,0,62.5,0.00,63.4
+34.882,sin mano,0.000,detener,0,61.5,0.00,62.4
+34.947,sin mano,0.000,detener,0,61.5,0.00,62.5
+35.014,sin mano,0.000,detener,0,63.8,0.00,64.7
+35.081,sin mano,0.000,detener,0,63.0,0.00,64.2
+35.146,sin mano,0.000,detener,0,61.7,0.00,62.6
+35.211,sin mano,0.000,detener,0,61.6,0.00,62.6
+35.277,sin mano,0.000,detener,0,61.7,0.00,62.6
+35.349,sin mano,0.000,detener,0,64.0,0.00,68.8
+35.414,sin mano,0.000,detener,0,61.7,0.00,62.6
+35.479,sin mano,0.000,detener,0,61.9,0.00,62.8
+35.545,sin mano,0.000,detener,0,61.7,0.00,62.6
+35.611,sin mano,0.000,detener,0,61.7,0.00,62.7
+35.676,sin mano,0.000,detener,0,62.1,0.00,63.1
+35.742,sin mano,0.000,detener,0,61.2,0.00,62.8
+35.808,sin mano,0.000,detener,0,61.4,0.00,62.6
+35.873,sin mano,0.000,detener,0,62.0,0.00,62.9
+35.938,sin mano,0.000,detener,0,61.4,0.00,62.6
+36.004,sin mano,0.000,detener,0,61.8,0.00,62.7
+36.070,sin mano,0.000,detener,0,63.0,0.00,63.9
+36.194,retroceder,0.897,detener,0,118.5,0.80,120.6
+36.257,detener,0.743,detener,0,58.4,0.82,60.8
+36.326,sin mano,0.000,detener,0,64.0,0.00,64.9
+36.450,ninguna,1.000,detener,0,119.2,0.80,121.5
+36.513,ninguna,1.000,detener,0,58.1,0.92,60.4
+36.576,ninguna,1.000,detener,0,58.3,0.92,60.5
+36.640,ninguna,1.000,detener,0,58.8,0.81,61.3
+36.703,ninguna,1.000,detener,0,58.4,0.83,60.4
+36.766,ninguna,1.000,detener,0,58.7,0.99,60.8
+36.831,ninguna,1.000,detener,0,59.1,0.80,61.1
+36.894,ninguna,1.000,detener,0,58.3,0.80,60.4
+36.957,ninguna,1.000,detener,0,57.7,0.98,60.1
+37.021,ninguna,1.000,detener,0,59.1,0.87,61.2
+37.085,ninguna,1.000,detener,0,59.2,0.87,61.2
+37.149,ninguna,1.000,detener,0,58.7,1.08,61.0
+37.212,ninguna,1.000,detener,0,58.6,0.81,60.6
+37.276,ninguna,1.000,detener,0,59.2,0.83,61.3
+37.340,ninguna,1.000,detener,0,58.7,0.80,61.3
+37.403,ninguna,1.000,detener,0,57.9,0.82,60.0
+37.466,ninguna,1.000,detener,0,57.9,0.81,60.1
+37.529,ninguna,1.000,detener,0,58.6,0.98,60.9
+37.594,ninguna,1.000,detener,0,59.5,0.80,61.6
+37.658,ninguna,1.000,detener,0,58.5,0.83,60.8
+37.722,ninguna,1.000,detener,0,59.0,0.79,61.0
+37.785,ninguna,1.000,detener,0,58.5,0.81,60.5
+37.849,ninguna,1.000,detener,0,59.0,0.81,61.4
+37.912,ninguna,1.000,detener,0,58.0,0.80,60.1
+37.976,ninguna,1.000,detener,0,59.1,0.82,61.5
+38.039,ninguna,1.000,detener,0,58.0,0.81,60.7
+38.103,ninguna,1.000,detener,0,59.3,0.85,61.4
+38.166,ninguna,1.000,detener,0,58.3,0.86,60.4
+38.229,ninguna,1.000,detener,0,58.6,0.95,60.7
+38.293,ninguna,1.000,detener,0,58.4,1.06,60.7
+38.372,ninguna,1.000,detener,0,70.2,0.83,75.3
+38.435,ninguna,1.000,detener,0,58.7,0.81,60.7
+38.500,ninguna,1.000,detener,0,59.3,0.83,61.3
+38.564,ninguna,1.000,detener,0,59.3,0.79,61.3
+38.627,ninguna,1.000,detener,0,58.1,0.84,60.1
+38.691,ninguna,1.000,detener,0,58.4,0.80,60.8
+38.756,ninguna,1.000,detener,0,60.8,0.80,62.8
+38.819,sin mano,0.000,detener,0,58.6,0.00,59.5
+38.885,sin mano,0.000,detener,0,62.2,0.00,63.1
+38.950,sin mano,0.000,detener,0,61.9,0.00,62.8
+39.017,sin mano,0.000,detener,0,62.7,0.00,63.6
+39.083,sin mano,0.000,detener,0,62.3,0.00,63.3
+39.149,sin mano,0.000,detener,0,62.6,0.00,63.5
+39.214,sin mano,0.000,detener,0,61.4,0.00,62.3
+39.281,sin mano,0.000,detener,0,63.1,0.00,64.0
+39.347,sin mano,0.000,detener,0,61.8,0.00,62.8
+39.413,sin mano,0.000,detener,0,62.4,0.00,63.5
+39.479,sin mano,0.000,detener,0,62.1,0.00,63.4
+39.545,sin mano,0.000,detener,0,61.5,0.00,62.8
+39.610,sin mano,0.000,detener,0,61.5,0.00,62.5
+39.675,sin mano,0.000,detener,0,61.3,0.00,62.6
+39.741,sin mano,0.000,detener,0,61.5,0.00,63.1
+39.807,sin mano,0.000,detener,0,62.5,0.00,63.4
+39.872,sin mano,0.000,detener,0,61.9,0.00,62.8
+39.937,sin mano,0.000,detener,0,61.3,0.00,62.3
+40.003,sin mano,0.000,detener,0,62.5,0.00,63.4
+40.069,sin mano,0.000,detener,0,62.7,0.00,63.6
+40.135,sin mano,0.000,detener,0,62.7,0.00,63.6
+40.201,sin mano,0.000,detener,0,62.7,0.00,63.6
+40.268,sin mano,0.000,detener,0,62.5,0.00,63.4
+40.347,sin mano,0.000,detener,0,75.3,0.00,76.3
+40.413,sin mano,0.000,detener,0,62.7,0.00,63.6
+40.479,sin mano,0.000,detener,0,62.5,0.00,63.4
+40.546,sin mano,0.000,detener,0,62.9,0.00,63.8
+40.612,sin mano,0.000,detener,0,62.5,0.00,63.4
+40.678,sin mano,0.000,detener,0,62.4,0.00,63.3
+40.744,sin mano,0.000,detener,0,62.3,0.00,63.3
+40.811,sin mano,0.000,detener,0,62.3,0.00,63.2
+40.877,sin mano,0.000,detener,0,62.5,0.00,63.4
+40.943,sin mano,0.000,detener,0,61.9,0.00,62.9
+41.009,sin mano,0.000,detener,0,60.5,0.00,62.2
+41.075,sin mano,0.000,detener,0,61.9,0.00,63.8
+41.141,sin mano,0.000,detener,0,61.8,0.00,63.6
+41.206,sin mano,0.000,detener,0,61.4,0.00,62.8
+41.273,sin mano,0.000,detener,0,62.6,0.00,63.6
+41.339,sin mano,0.000,detener,0,62.3,0.00,63.2
+41.406,sin mano,0.000,detener,0,63.0,0.00,64.0
+41.473,sin mano,0.000,detener,0,63.4,0.00,64.3
+41.538,sin mano,0.000,detener,0,61.9,0.00,62.8
+41.604,sin mano,0.000,detener,0,61.5,0.00,62.4
+41.670,sin mano,0.000,detener,0,62.6,0.00,63.5
+41.737,sin mano,0.000,detener,0,62.4,0.00,63.3
+41.802,sin mano,0.000,detener,0,61.7,0.00,62.7
+41.868,sin mano,0.000,detener,0,61.9,0.00,63.0
+41.935,sin mano,0.000,detener,0,63.3,0.00,64.2
+42.001,sin mano,0.000,detener,0,62.6,0.00,63.5
+42.067,sin mano,0.000,detener,0,62.4,0.00,63.3
+42.134,sin mano,0.000,detener,0,63.0,0.00,64.0
+42.200,sin mano,0.000,detener,0,62.1,0.00,63.1
+42.267,sin mano,0.000,detener,0,63.6,0.00,64.5
+42.332,sin mano,0.000,detener,0,61.7,0.00,62.6
+42.403,sin mano,0.000,detener,0,65.4,0.00,67.0
+42.469,sin mano,0.000,detener,0,62.6,0.00,63.5
+42.535,sin mano,0.000,detener,0,62.4,0.00,63.3
+42.600,sin mano,0.000,detener,0,61.8,0.00,62.7
+42.666,sin mano,0.000,detener,0,62.3,0.00,63.2
+42.734,sin mano,0.000,detener,0,62.8,0.00,63.8
+42.801,sin mano,0.000,detener,0,63.1,0.00,64.1
+42.866,sin mano,0.000,detener,0,61.7,0.00,62.7
+42.932,sin mano,0.000,detener,0,62.2,0.00,63.1
+42.998,sin mano,0.000,detener,0,62.3,0.00,63.2
+43.121,ninguna,1.000,detener,0,118.1,0.80,120.1
+43.184,ninguna,1.000,detener,0,59.1,0.82,61.1
+43.248,ninguna,1.000,detener,0,58.8,0.81,60.8
+43.313,ninguna,1.000,detener,0,58.9,0.81,61.0
+43.376,ninguna,1.000,detener,0,58.1,0.79,60.1
+43.438,ninguna,1.000,detener,0,57.3,0.92,59.8
+43.502,ninguna,1.000,detener,0,58.7,0.89,60.8
+43.569,ninguna,1.000,detener,0,61.3,0.81,63.3
+43.634,ninguna,1.000,detener,0,60.3,0.81,62.3
+43.698,ninguna,1.000,detener,0,59.0,0.85,61.1
+43.762,ninguna,1.000,detener,0,59.7,0.80,61.7
+43.825,ninguna,1.000,detener,0,58.9,0.80,60.9
+43.889,ninguna,1.000,detener,0,57.8,0.81,60.2
+43.953,ninguna,1.000,detener,0,59.1,0.81,61.3
+44.016,ninguna,1.000,detener,0,58.5,0.82,60.6
+44.080,ninguna,1.000,detener,0,59.2,0.84,61.2
+44.144,ninguna,1.000,detener,0,59.0,0.96,61.2
+44.207,ninguna,1.000,detener,0,58.7,0.81,60.7
+44.272,ninguna,1.000,detener,0,59.5,0.82,62.0
+44.340,ninguna,1.000,detener,0,59.2,3.32,64.3
+44.406,ninguna,1.000,detener,0,58.0,0.80,60.1
+44.470,ninguna,1.000,detener,0,59.5,0.81,61.5
+44.534,ninguna,1.000,detener,0,59.0,0.84,61.0
+44.597,ninguna,1.000,detener,0,58.5,0.82,60.5
+44.660,ninguna,1.000,detener,0,58.6,0.91,60.7
+44.725,ninguna,1.000,detener,0,59.9,0.81,61.9
+44.788,ninguna,1.000,detener,0,58.3,0.82,60.7
+44.852,ninguna,1.000,detener,0,59.9,0.82,61.9
+44.917,ninguna,1.000,detener,0,59.0,0.85,61.1
+44.980,ninguna,0.999,detener,0,58.1,0.83,60.1
+45.043,ninguna,0.999,detener,0,58.2,0.98,60.5
+45.106,ninguna,0.999,detener,0,58.3,0.79,60.3
+45.170,ninguna,1.000,detener,0,59.1,0.80,61.4
+45.234,ninguna,1.000,detener,0,59.2,0.84,61.2
+45.297,ninguna,1.000,detener,0,58.6,0.82,60.7
+45.362,ninguna,1.000,detener,0,60.1,0.82,62.1
+45.425,ninguna,1.000,detener,0,58.5,0.82,60.5
+45.489,ninguna,1.000,detener,0,59.1,0.81,61.2
+45.552,ninguna,1.000,detener,0,58.1,0.79,60.2
+45.615,ninguna,1.000,detener,0,58.6,0.80,60.6
+45.679,ninguna,1.000,detener,0,59.0,0.81,61.0
+45.742,ninguna,1.000,detener,0,58.2,0.83,60.3
+45.805,ninguna,1.000,detener,0,58.6,0.98,60.8
+45.869,ninguna,1.000,detener,0,58.1,0.86,60.5
+45.932,ninguna,1.000,detener,0,58.3,0.79,60.3
+45.995,ninguna,1.000,detener,0,58.9,0.79,60.8
+46.059,ninguna,1.000,detener,0,58.1,0.84,60.5
+46.123,ninguna,1.000,detener,0,58.3,0.79,60.4
+46.187,ninguna,1.000,detener,0,58.5,0.80,61.2
+46.251,ninguna,1.000,detener,0,59.2,0.79,61.1
+46.314,ninguna,1.000,detener,0,58.2,0.81,60.3
+46.388,ninguna,1.000,detener,0,69.3,0.82,71.4
+46.452,ninguna,1.000,detener,0,58.9,1.03,61.2
+46.516,ninguna,1.000,detener,0,59.5,0.81,61.5
+46.579,ninguna,1.000,detener,0,58.9,0.79,60.9
+46.643,ninguna,1.000,detener,0,58.2,0.90,60.3
+46.707,ninguna,1.000,detener,0,59.0,0.79,61.0
+46.769,ninguna,1.000,detener,0,57.5,0.80,60.0
+46.833,ninguna,1.000,detener,0,58.5,0.81,60.5
+46.896,ninguna,1.000,detener,0,58.2,0.83,60.2
+46.959,ninguna,1.000,detener,0,58.6,0.89,60.7
+47.022,ninguna,1.000,detener,0,58.4,0.81,60.4
+47.086,ninguna,1.000,detener,0,58.8,1.04,61.0
+47.149,ninguna,1.000,detener,0,57.8,0.99,60.0
+47.212,ninguna,1.000,detener,0,58.3,0.82,60.3
+47.275,ninguna,1.000,detener,0,58.6,0.82,60.6
+47.341,ninguna,1.000,detener,0,60.5,0.94,62.7
+47.417,ninguna,1.000,detener,0,70.4,0.83,72.4
+47.481,ninguna,1.000,detener,0,59.0,0.81,61.2
+47.545,ninguna,1.000,detener,0,59.1,0.79,61.2
+47.608,ninguna,1.000,detener,0,58.0,0.83,60.2
+47.671,ninguna,1.000,detener,0,58.9,0.81,60.9
+47.735,ninguna,1.000,detener,0,59.5,0.81,61.5
+47.798,ninguna,1.000,detener,0,58.1,0.80,60.4
+47.861,ninguna,1.000,detener,0,58.3,0.82,60.3
+47.924,ninguna,1.000,detener,0,58.1,0.82,60.1
+47.987,ninguna,1.000,detener,0,58.2,0.82,60.2
+48.050,ninguna,1.000,detener,0,58.8,0.79,60.8
+48.114,ninguna,1.000,detener,0,58.6,0.82,60.9
+48.178,ninguna,1.000,detener,0,58.9,0.83,60.9
+48.243,ninguna,1.000,detener,0,59.1,0.97,61.2
+48.308,ninguna,1.000,detener,0,60.0,0.87,62.0
+48.371,ninguna,1.000,detener,0,58.8,0.79,60.8
+48.435,ninguna,0.999,detener,0,58.0,0.81,60.3
+48.498,ninguna,0.514,detener,0,58.2,0.81,60.1
+48.561,girar_izquierda,0.975,detener,0,58.4,0.80,60.3
+48.624,girar_izquierda,0.769,detener,0,58.1,0.79,60.1
+48.687,girar_izquierda,1.000,detener,0,58.4,0.79,60.6
+48.752,girar_izquierda,1.000,girar_izquierda,1,59.4,0.80,61.5
+48.816,sin mano,0.000,girar_izquierda,0,60.7,0.00,61.7
+48.940,retroceder,0.986,girar_izquierda,0,118.6,0.81,120.6
+49.003,retroceder,0.942,girar_izquierda,0,57.8,0.82,60.2
+49.066,sin mano,0.000,girar_izquierda,0,59.8,0.00,60.7
+49.190,ninguna,0.593,girar_izquierda,0,119.6,0.82,121.7
+49.254,retroceder,0.715,girar_izquierda,0,58.2,0.85,60.7
+49.318,girar_derecha,0.835,girar_izquierda,0,57.9,0.80,60.3
+49.392,ninguna,0.553,girar_izquierda,0,69.2,0.91,71.4
+49.456,retroceder,0.734,girar_izquierda,0,58.9,0.98,61.1
+49.519,sin mano,0.000,girar_izquierda,0,58.4,0.00,59.9
+49.584,sin mano,0.000,girar_izquierda,0,61.9,0.00,62.8
+49.650,sin mano,0.000,girar_izquierda,0,61.7,0.00,62.6
+49.717,sin mano,0.000,detener,1,62.2,0.00,63.6
+49.784,sin mano,0.000,detener,0,63.6,0.00,64.6
+49.850,sin mano,0.000,detener,0,62.4,0.00,63.3
+49.915,sin mano,0.000,detener,0,61.2,0.00,62.1
+49.981,sin mano,0.000,detener,0,61.8,0.00,63.0
+50.047,sin mano,0.000,detener,0,62.1,0.00,63.1
+50.112,sin mano,0.000,detener,0,61.9,0.00,62.8
+50.179,sin mano,0.000,detener,0,62.9,0.00,63.8
+50.246,sin mano,0.000,detener,0,62.8,0.00,63.7
+50.313,sin mano,0.000,detener,0,63.6,0.00,64.5
+50.379,sin mano,0.000,detener,0,62.4,0.00,63.7
+50.446,sin mano,0.000,detener,0,62.0,0.00,63.0
+50.511,sin mano,0.000,detener,0,61.7,0.00,62.6
+50.577,sin mano,0.000,detener,0,62.0,0.00,62.9
+50.642,sin mano,0.000,detener,0,61.8,0.00,62.7
+50.707,sin mano,0.000,detener,0,61.8,0.00,62.7
+50.773,sin mano,0.000,detener,0,62.1,0.00,63.0
+50.839,sin mano,0.000,detener,0,61.6,0.00,62.9
+50.904,sin mano,0.000,detener,0,61.0,0.00,62.3
+50.969,sin mano,0.000,detener,0,61.5,0.00,62.8
+51.036,sin mano,0.000,detener,0,62.1,0.00,63.0
+51.101,sin mano,0.000,detener,0,61.9,0.00,62.8
+51.168,sin mano,0.000,detener,0,61.9,0.00,62.8
+51.291,girar_derecha,0.730,detener,0,118.8,0.85,120.9
+51.355,retroceder,0.849,detener,0,58.2,0.79,60.2
+51.427,retroceder,0.932,detener,0,66.5,0.84,69.2
+51.490,retroceder,0.962,detener,0,58.2,0.85,60.2
+51.552,sin mano,0.000,detener,0,58.5,0.00,59.5
+51.617,sin mano,0.000,detener,0,61.7,0.00,62.7
+51.681,sin mano,0.000,detener,0,61.6,0.00,62.5
+51.747,sin mano,0.000,detener,0,61.7,0.00,62.9
+51.812,sin mano,0.000,detener,0,61.6,0.00,62.5
+51.935,mano izquierda (ignorada),0.000,detener,0,118.8,0.00,119.9
+51.998,ninguna,0.999,detener,0,58.0,0.88,60.1
+52.062,ninguna,1.000,detener,0,59.0,0.82,61.1
+52.126,ninguna,1.000,detener,0,59.8,0.81,61.8
+52.190,ninguna,1.000,detener,0,58.4,0.81,60.4
+52.253,ninguna,1.000,detener,0,58.6,0.92,60.7
+52.318,ninguna,1.000,detener,0,58.4,1.05,61.0
+52.381,ninguna,1.000,detener,0,58.1,0.80,60.3
+52.444,ninguna,1.000,detener,0,58.4,0.82,60.4
+52.507,ninguna,1.000,detener,0,58.3,0.88,60.4
+52.570,ninguna,1.000,detener,0,58.8,0.79,60.8
+52.634,ninguna,1.000,detener,0,58.2,0.84,60.8
+52.698,ninguna,1.000,detener,0,58.6,0.81,60.6
+52.762,ninguna,1.000,detener,0,58.8,0.79,60.9
+52.825,ninguna,1.000,detener,0,58.3,0.81,60.7
+52.889,ninguna,1.000,detener,0,58.5,0.82,60.6
+52.952,ninguna,1.000,detener,0,57.2,0.80,59.9
+53.016,ninguna,1.000,detener,0,59.1,0.84,61.1
+53.079,ninguna,1.000,detener,0,58.0,0.81,60.1
+53.143,ninguna,1.000,detener,0,59.1,0.83,61.2
+53.206,ninguna,1.000,detener,0,58.1,0.91,60.4
+53.269,ninguna,1.000,detener,0,58.8,0.84,60.9
+53.333,ninguna,1.000,detener,0,57.9,0.81,60.2
+53.402,ninguna,1.000,detener,0,64.4,0.83,66.4
+53.465,ninguna,1.000,detener,0,58.8,0.81,60.8
+53.529,ninguna,1.000,detener,0,58.4,0.83,60.4
+53.593,ninguna,1.000,detener,0,59.3,0.81,61.5
+53.656,ninguna,1.000,detener,0,58.0,0.84,60.1
+53.719,ninguna,1.000,detener,0,58.5,0.82,60.5
+53.782,ninguna,1.000,detener,0,58.1,0.81,60.0
+53.845,ninguna,1.000,detener,0,58.3,0.81,60.3
+53.908,ninguna,1.000,detener,0,58.4,0.83,60.4
+53.971,ninguna,1.000,detener,0,58.3,0.80,60.3
+54.034,ninguna,1.000,detener,0,58.0,0.79,60.8
+54.098,ninguna,1.000,detener,0,58.3,0.80,60.3
+54.161,ninguna,1.000,detener,0,58.3,0.82,60.2
+54.225,ninguna,1.000,detener,0,59.1,0.81,61.1
+54.290,ninguna,1.000,detener,0,60.5,0.85,62.8
+54.354,ninguna,1.000,detener,0,58.5,0.81,60.5
+54.426,ninguna,1.000,detener,0,66.7,0.82,69.3
+54.489,ninguna,0.987,detener,0,58.1,0.81,60.1
+54.552,girar_izquierda,0.993,detener,0,58.3,0.80,60.5
+54.616,detener,0.992,detener,0,59.3,0.79,61.6
+54.679,sin mano,0.000,detener,0,59.2,0.00,60.1
+54.746,sin mano,0.000,detener,0,62.3,0.00,63.4
+54.868,sin mano,0.000,detener,0,118.5,0.00,119.6
+54.934,sin mano,0.000,detener,0,61.8,0.00,63.0
+55.056,sin mano,0.000,detener,0,118.3,0.00,119.2
+55.121,sin mano,0.000,detener,0,61.5,0.00,62.4
+55.187,sin mano,0.000,detener,0,62.9,0.00,64.2
+55.256,sin mano,0.000,detener,0,63.9,0.00,65.2
+55.389,girar_derecha,0.924,detener,0,127.9,1.10,130.3
+55.454,girar_derecha,0.678,detener,0,59.8,0.93,61.9
+55.517,retroceder,0.906,detener,0,57.9,0.83,60.3
+55.580,retroceder,0.886,detener,0,58.5,0.81,60.4
+55.643,retroceder,0.880,detener,0,58.2,0.91,60.3
+55.707,retroceder,0.912,retroceder,1,58.5,1.00,60.9
+55.774,retroceder,0.741,retroceder,0,61.8,1.03,64.3
+55.837,retroceder,0.710,retroceder,0,58.2,1.06,60.6
+55.901,girar_derecha,0.890,retroceder,0,58.0,1.03,60.5
+55.963,girar_derecha,0.647,retroceder,0,57.9,0.79,59.8
+56.027,retroceder,0.661,retroceder,0,58.4,0.83,60.4
+56.090,retroceder,0.741,retroceder,0,58.3,0.99,60.4
+56.153,ninguna,0.527,retroceder,0,58.3,0.84,60.3
+56.216,girar_derecha,0.814,retroceder,0,57.7,0.81,60.6
+56.281,ninguna,0.553,retroceder,0,60.8,0.89,62.8
+56.348,ninguna,0.991,retroceder,0,61.3,0.82,63.4
+56.411,sin mano,0.000,retroceder,0,58.7,0.00,59.6
+56.477,sin mano,0.000,detener,1,61.9,0.00,63.1
+56.544,sin mano,0.000,detener,0,63.3,0.00,64.3
+56.610,sin mano,0.000,detener,0,62.8,0.00,63.7
+56.675,sin mano,0.000,detener,0,61.5,0.00,62.4
+56.740,sin mano,0.000,detener,0,61.9,0.00,62.8
+56.806,sin mano,0.000,detener,0,61.6,0.00,62.4
+56.871,sin mano,0.000,detener,0,61.9,0.00,62.8
+56.937,sin mano,0.000,detener,0,62.0,0.00,62.9
+57.003,sin mano,0.000,detener,0,60.7,0.00,62.2
+57.068,sin mano,0.000,detener,0,61.2,0.00,62.9
+57.135,sin mano,0.000,detener,0,61.7,0.00,63.0
+57.199,sin mano,0.000,detener,0,61.5,0.00,62.4
+57.264,sin mano,0.000,detener,0,61.7,0.00,62.6
+57.397,sin mano,0.000,detener,0,129.7,0.00,130.6
+57.463,sin mano,0.000,detener,0,62.6,0.00,63.5
+57.528,sin mano,0.000,detener,0,61.8,0.00,62.7
+57.594,sin mano,0.000,detener,0,62.3,0.00,63.7
+57.661,sin mano,0.000,detener,0,62.2,0.00,63.1
+57.783,sin mano,0.000,detener,0,117.9,0.00,119.1
+57.848,sin mano,0.000,detener,0,61.7,0.00,62.6
+57.913,sin mano,0.000,detener,0,61.8,0.00,62.7
+57.978,sin mano,0.000,detener,0,61.0,0.00,61.9
+58.102,retroceder,0.927,detener,0,118.1,0.82,120.1
+58.167,retroceder,0.971,detener,0,59.9,0.80,62.5
+58.229,sin mano,0.000,detener,0,58.2,0.00,59.5
+58.295,sin mano,0.000,detener,0,62.4,0.00,63.3
+58.418,sin mano,0.000,detener,0,119.6,0.00,120.5
+58.541,ninguna,0.977,detener,0,117.2,1.11,120.0
+58.604,ninguna,1.000,detener,0,58.4,0.81,60.4
+58.667,ninguna,1.000,detener,0,58.4,0.81,60.4
+58.730,ninguna,1.000,detener,0,58.7,0.80,60.7
+58.794,ninguna,1.000,detener,0,59.8,0.79,61.8
+58.859,ninguna,1.000,detener,0,59.6,0.97,61.8
+58.926,ninguna,1.000,detener,0,61.4,0.83,63.5
+58.990,ninguna,1.000,detener,0,59.2,0.82,61.2
+59.056,ninguna,1.000,detener,0,61.3,0.92,63.4
+59.120,ninguna,1.000,detener,0,59.1,0.82,61.3
+59.186,ninguna,1.000,detener,0,61.3,0.80,63.3
+59.249,ninguna,1.000,detener,0,58.4,0.81,60.8
+59.314,ninguna,1.000,detener,0,59.0,0.81,61.1
+59.378,ninguna,1.000,detener,0,58.8,0.83,60.9
+59.448,ninguna,1.000,detener,0,61.8,0.82,67.5
+59.512,ninguna,1.000,detener,0,59.3,0.82,61.4
+59.576,ninguna,1.000,detener,0,59.2,0.80,61.3
+59.639,ninguna,1.000,detener,0,58.4,0.82,60.5
+59.703,ninguna,1.000,detener,0,58.8,0.81,60.9
+59.767,ninguna,1.000,detener,0,57.7,0.81,61.5
+59.831,ninguna,1.000,detener,0,58.9,0.81,61.0
+59.894,ninguna,1.000,detener,0,58.7,0.97,60.9
+59.957,ninguna,1.000,detener,0,58.6,0.81,60.6
+60.022,ninguna,1.000,detener,0,59.8,0.92,61.9
+60.085,ninguna,1.000,detener,0,57.9,0.81,60.0
+60.148,ninguna,1.000,detener,0,57.7,0.79,60.6
+60.211,ninguna,1.000,detener,0,57.8,0.79,59.7
+60.275,ninguna,1.000,detener,0,58.8,0.82,60.8
+60.340,ninguna,1.000,detener,0,59.8,0.81,61.8
+60.404,ninguna,1.000,detener,0,58.6,0.80,60.5
+60.467,ninguna,1.000,detener,0,58.8,0.81,60.8
+60.532,ninguna,1.000,detener,0,59.5,0.82,62.0
+60.595,ninguna,1.000,detener,0,58.8,0.79,60.8
+60.661,ninguna,1.000,detener,0,59.1,0.82,61.1
+60.723,ninguna,1.000,detener,0,58.3,0.81,60.4
+60.786,ninguna,1.000,detener,0,58.3,0.81,60.3
+60.850,ninguna,1.000,detener,0,59.1,0.81,61.1
+60.913,ninguna,1.000,detener,0,58.8,0.79,60.8
+60.977,ninguna,1.000,detener,0,58.8,0.80,60.9
+61.042,ninguna,1.000,detener,0,59.6,0.79,61.7
+61.105,ninguna,1.000,detener,0,58.3,0.82,60.3
+61.168,ninguna,1.000,detener,0,58.8,0.80,60.8
+61.232,ninguna,1.000,detener,0,58.4,0.82,60.6
+61.295,ninguna,1.000,detener,0,58.7,0.80,60.7
+61.358,ninguna,1.000,detener,0,58.3,0.81,60.3
+61.423,ninguna,1.000,detener,0,59.9,0.83,61.9
+61.486,ninguna,1.000,detener,0,58.7,0.81,60.7
+61.549,ninguna,1.000,detener,0,58.6,0.82,60.8
+61.614,ninguna,1.000,detener,0,58.4,0.84,61.1
+61.677,ninguna,1.000,detener,0,58.9,0.84,61.0
+61.741,ninguna,1.000,detener,0,58.4,0.83,60.6
+61.806,ninguna,1.000,detener,0,59.0,0.81,61.0
+61.870,ninguna,1.000,detener,0,58.3,0.83,60.7
+61.933,ninguna,1.000,detener,0,58.5,0.84,60.6
+61.996,ninguna,1.000,detener,0,58.7,0.82,60.7
+62.060,ninguna,1.000,detener,0,58.1,0.80,60.1
+62.123,ninguna,1.000,detener,0,58.0,0.83,60.1
+62.186,ninguna,1.000,detener,0,58.2,0.79,60.2
+62.249,ninguna,1.000,detener,0,57.7,0.79,60.3
+62.313,ninguna,1.000,detener,0,59.3,0.81,61.5
+62.377,ninguna,0.999,detener,0,59.2,0.82,61.2
+62.440,ninguna,0.999,detener,0,58.1,0.80,60.1
+62.503,ninguna,0.996,detener,0,58.4,0.81,60.5
+62.567,ninguna,1.000,detener,0,58.5,0.81,60.8
+62.630,ninguna,1.000,detener,0,58.5,0.79,60.8
+62.695,ninguna,1.000,detener,0,59.2,0.82,61.2
+62.757,ninguna,1.000,detener,0,57.8,0.80,59.8
+62.820,ninguna,0.998,detener,0,58.3,0.87,60.7
+62.884,girar_izquierda,0.787,detener,0,58.1,0.79,60.1
+62.947,girar_izquierda,1.000,detener,0,58.2,0.83,60.6
+63.009,sin mano,0.000,detener,0,58.8,0.00,59.6
+63.132,sin mano,0.000,detener,0,118.5,0.00,119.5
+63.197,sin mano,0.000,detener,0,61.3,0.00,62.5
+63.263,sin mano,0.000,detener,0,62.2,0.00,63.1
+63.328,sin mano,0.000,detener,0,61.8,0.00,62.7
+63.394,sin mano,0.000,detener,0,61.2,0.00,62.1
+63.471,sin mano,0.000,detener,0,73.2,0.00,74.2
+63.536,sin mano,0.000,detener,0,61.7,0.00,62.7
+63.602,sin mano,0.000,detener,0,62.3,0.00,63.2
+63.669,sin mano,0.000,detener,0,63.2,0.00,64.1
+63.734,sin mano,0.000,detener,0,61.9,0.00,62.8
+63.800,sin mano,0.000,detener,0,61.3,0.00,62.5
+63.866,sin mano,0.000,detener,0,61.2,0.00,62.9
+63.931,sin mano,0.000,detener,0,61.4,0.00,62.7
+63.997,sin mano,0.000,detener,0,61.2,0.00,62.1
+64.062,sin mano,0.000,detener,0,61.9,0.00,62.8
+64.127,sin mano,0.000,detener,0,61.1,0.00,62.3
+64.192,sin mano,0.000,detener,0,61.8,0.00,62.7
+64.259,sin mano,0.000,detener,0,62.3,0.00,63.3
+64.325,sin mano,0.000,detener,0,62.7,0.00,63.6
+64.391,sin mano,0.000,detener,0,62.8,0.00,63.7
+64.456,sin mano,0.000,detener,0,62.0,0.00,62.9
+64.522,sin mano,0.000,detener,0,61.6,0.00,62.5
+64.587,sin mano,0.000,detener,0,61.8,0.00,62.7
+64.652,sin mano,0.000,detener,0,61.9,0.00,62.8
+64.719,sin mano,0.000,detener,0,62.5,0.00,63.4
+64.785,sin mano,0.000,detener,0,63.0,0.00,63.9
+64.851,sin mano,0.000,detener,0,61.9,0.00,62.8
+64.917,sin mano,0.000,detener,0,60.8,0.00,62.1
+64.982,sin mano,0.000,detener,0,60.8,0.00,62.4
+65.047,sin mano,0.000,detener,0,61.7,0.00,62.6
+65.112,sin mano,0.000,detener,0,61.4,0.00,62.3
+65.176,sin mano,0.000,detener,0,61.2,0.00,62.1
+65.242,sin mano,0.000,detener,0,61.6,0.00,62.5
+65.308,sin mano,0.000,detener,0,62.8,0.00,63.7
+65.374,sin mano,0.000,detener,0,61.9,0.00,62.9
+65.450,sin mano,0.000,detener,0,71.5,0.00,72.4
+65.516,sin mano,0.000,detener,0,61.5,0.00,63.2
+65.581,sin mano,0.000,detener,0,61.4,0.00,62.7
+65.648,sin mano,0.000,detener,0,62.1,0.00,63.0
+65.713,sin mano,0.000,detener,0,61.7,0.00,62.5
+65.778,sin mano,0.000,detener,0,61.9,0.00,62.8
+65.844,sin mano,0.000,detener,0,61.5,0.00,62.4
+65.909,sin mano,0.000,detener,0,61.9,0.00,62.8
+65.976,sin mano,0.000,detener,0,62.2,0.00,63.1
+66.042,sin mano,0.000,detener,0,62.9,0.00,63.8
+66.108,sin mano,0.000,detener,0,61.8,0.00,62.7
+66.173,sin mano,0.000,detener,0,61.2,0.00,62.1
+66.238,sin mano,0.000,detener,0,62.0,0.00,62.9
+66.305,sin mano,0.000,detener,0,63.0,0.00,63.9
+66.371,sin mano,0.000,detener,0,61.4,0.00,62.3
+66.437,sin mano,0.000,detener,0,62.0,0.00,62.9
+66.502,sin mano,0.000,detener,0,61.3,0.00,62.2
+66.625,ninguna,1.000,detener,0,118.5,0.81,120.5
+66.689,ninguna,0.992,detener,0,58.7,0.84,60.7
+66.753,ninguna,1.000,detener,0,59.1,0.99,61.3
+66.816,ninguna,0.999,detener,0,58.4,0.82,60.5
+66.879,ninguna,0.999,detener,0,58.1,0.80,60.8
+66.942,ninguna,1.000,detener,0,57.9,0.79,59.9
+67.006,ninguna,1.000,detener,0,58.6,0.81,60.6
+67.070,ninguna,1.000,detener,0,58.7,0.99,60.9
+67.133,ninguna,1.000,detener,0,58.1,0.82,60.1
+67.196,ninguna,1.000,detener,0,58.3,0.82,60.9
+67.259,ninguna,1.000,detener,0,58.3,0.81,60.3
+67.322,ninguna,1.000,detener,0,58.8,0.80,60.9
+67.386,ninguna,1.000,detener,0,58.0,0.90,60.3
+67.462,ninguna,1.000,detener,0,71.1,0.81,73.2
+67.527,ninguna,1.000,detener,0,60.4,0.82,62.4
+67.591,ninguna,1.000,detener,0,59.2,0.81,61.2
+67.654,ninguna,1.000,detener,0,58.3,0.81,60.4
+67.718,ninguna,1.000,detener,0,59.0,0.85,61.1
+67.783,ninguna,1.000,detener,0,58.9,0.82,61.0
+67.846,ninguna,1.000,detener,0,58.3,0.80,60.9
+67.912,ninguna,1.000,detener,0,59.5,0.92,61.6
+67.975,ninguna,1.000,detener,0,58.6,0.80,60.7
+68.039,ninguna,1.000,detener,0,59.6,0.80,61.6
+68.102,ninguna,1.000,detener,0,58.4,0.96,60.5
+68.164,ninguna,1.000,detener,0,57.9,0.81,59.9
+68.229,ninguna,0.999,detener,0,59.0,0.81,61.4
+68.293,ninguna,1.000,detener,0,59.5,0.79,61.5
+68.357,ninguna,1.000,detener,0,58.5,0.83,60.6
+68.420,ninguna,1.000,detener,0,58.2,0.80,60.2
+68.484,ninguna,1.000,detener,0,59.4,0.80,61.3
+68.548,ninguna,1.000,detener,0,59.9,0.81,61.9
+68.612,ninguna,1.000,detener,0,58.3,0.82,60.7
+68.676,ninguna,1.000,detener,0,58.7,0.83,60.7
+68.740,ninguna,1.000,detener,0,59.4,0.83,61.4
+68.804,ninguna,1.000,detener,0,59.0,0.81,61.0
+68.868,ninguna,0.647,detener,0,59.7,0.89,61.8
+68.932,ninguna,0.599,detener,0,58.4,0.81,60.4
+68.996,ninguna,0.963,detener,0,57.8,0.80,61.3
+69.059,ninguna,0.996,detener,0,58.6,0.83,60.6
+69.124,ninguna,0.998,detener,0,60.2,0.82,62.1
+69.188,ninguna,0.973,detener,0,59.1,0.82,61.3
+69.254,ninguna,0.787,detener,0,60.6,1.04,62.9
+69.317,avanzar,0.996,detener,0,58.6,0.91,60.7
+69.381,avanzar,0.980,detener,0,58.2,0.81,60.2
+69.444,avanzar,1.000,detener,0,58.0,0.89,60.5
+69.511,sin mano,0.000,detener,0,62.5,0.00,64.0
+69.578,sin mano,0.000,detener,0,62.7,0.00,63.6
+69.643,sin mano,0.000,detener,0,61.4,0.00,62.5
+69.709,sin mano,0.000,detener,0,61.9,0.00,63.0
+69.774,sin mano,0.000,detener,0,61.7,0.00,62.7
+69.841,sin mano,0.000,detener,0,62.8,0.00,63.7
+69.906,sin mano,0.000,detener,0,61.6,0.00,62.5
+69.971,sin mano,0.000,detener,0,61.9,0.00,62.8
+70.037,sin mano,0.000,detener,0,61.7,0.00,62.6
+70.103,sin mano,0.000,detener,0,62.2,0.00,63.1
+70.169,sin mano,0.000,detener,0,62.0,0.00,62.9
+70.235,sin mano,0.000,detener,0,62.0,0.00,62.9
+70.302,sin mano,0.000,detener,0,63.4,0.00,64.3
+70.368,sin mano,0.000,detener,0,62.7,0.00,63.6
+70.433,sin mano,0.000,detener,0,61.6,0.00,62.5
+70.555,sin mano,0.000,detener,0,117.3,0.00,118.7
+70.678,ninguna,1.000,detener,0,117.9,0.79,119.9
+70.741,ninguna,1.000,detener,0,58.2,0.84,60.2
+70.804,ninguna,1.000,detener,0,58.5,0.82,60.5
+70.868,ninguna,1.000,detener,0,58.9,0.81,61.0
+70.933,ninguna,1.000,detener,0,59.4,0.88,61.8
+70.998,ninguna,1.000,detener,0,60.0,0.82,62.5
+71.062,ninguna,1.000,detener,0,58.8,0.80,61.5
+71.126,ninguna,1.000,detener,0,59.8,0.80,61.7
+71.190,ninguna,1.000,detener,0,59.3,0.80,61.3
+71.254,ninguna,1.000,detener,0,58.6,1.03,60.8
+71.318,ninguna,1.000,detener,0,58.7,0.82,61.1
+71.381,ninguna,1.000,detener,0,58.3,0.80,60.4
+71.444,ninguna,1.000,detener,0,58.4,0.81,60.9
+71.518,ninguna,1.000,detener,0,65.6,0.80,70.7
+71.583,ninguna,1.000,detener,0,59.6,0.81,61.6
+71.647,ninguna,1.000,detener,0,59.2,0.85,61.2
+71.712,ninguna,1.000,detener,0,57.7,0.83,61.0
+71.774,ninguna,1.000,detener,0,58.0,0.79,59.9
+71.838,ninguna,1.000,detener,0,59.0,0.78,60.9
+71.903,ninguna,1.000,detener,0,58.7,0.89,61.1
+71.965,ninguna,1.000,detener,0,57.8,0.85,59.9
+72.029,ninguna,1.000,detener,0,57.9,0.85,60.3
+72.093,ninguna,1.000,detener,0,58.6,1.02,61.1
+72.156,ninguna,1.000,detener,0,58.4,0.81,60.4
+72.219,ninguna,1.000,detener,0,58.6,0.81,60.6
+72.283,ninguna,1.000,detener,0,58.9,0.83,60.9
+72.348,ninguna,1.000,detener,0,60.2,0.80,62.4
+72.412,ninguna,1.000,detener,0,58.7,0.81,61.2
+72.475,ninguna,1.000,detener,0,58.1,0.81,60.1
+72.539,ninguna,1.000,detener,0,59.1,0.83,61.1
+72.602,ninguna,1.000,detener,0,58.4,0.81,60.4
+72.665,ninguna,1.000,detener,0,58.6,0.98,60.8
+72.728,ninguna,1.000,detener,0,58.1,0.80,60.7
+72.792,ninguna,0.995,detener,0,58.9,0.81,60.9
+72.856,ninguna,0.997,detener,0,58.6,0.80,60.9
+72.919,sin mano,0.000,detener,0,59.3,0.00,60.2
+72.984,sin mano,0.000,detener,0,61.6,0.00,62.6
+73.049,sin mano,0.000,detener,0,61.1,0.00,62.3
+73.114,sin mano,0.000,detener,0,61.4,0.00,62.3
+73.180,sin mano,0.000,detener,0,61.2,0.00,63.7
+73.245,sin mano,0.000,detener,0,60.7,0.00,62.3
+73.312,sin mano,0.000,detener,0,62.2,0.00,63.4
+73.378,sin mano,0.000,detener,0,62.5,0.00,63.4
+73.443,sin mano,0.000,detener,0,61.3,0.00,62.2
+73.514,sin mano,0.000,detener,0,67.4,0.00,68.8
+73.580,sin mano,0.000,detener,0,61.1,0.00,62.3
+73.646,sin mano,0.000,detener,0,61.6,0.00,63.2
+73.712,sin mano,0.000,detener,0,61.7,0.00,62.9
+73.777,sin mano,0.000,detener,0,61.2,0.00,62.1
+73.842,sin mano,0.000,detener,0,61.3,0.00,62.2
+73.907,sin mano,0.000,detener,0,61.6,0.00,62.5
+73.972,sin mano,0.000,detener,0,61.8,0.00,62.7
+74.039,sin mano,0.000,detener,0,62.1,0.00,63.0
+74.104,sin mano,0.000,detener,0,62.0,0.00,62.9
+74.170,sin mano,0.000,detener,0,61.5,0.00,62.5
+74.235,sin mano,0.000,detener,0,61.5,0.00,62.4
+74.301,sin mano,0.000,detener,0,62.9,0.00,63.8
+74.369,sin mano,0.000,detener,0,63.9,0.00,64.8
+74.435,sin mano,0.000,detener,0,61.9,0.00,62.8
+74.501,sin mano,0.000,detener,0,61.6,0.00,62.5
+74.566,sin mano,0.000,detener,0,61.7,0.00,62.6
+74.632,sin mano,0.000,detener,0,61.7,0.00,62.6
+74.696,sin mano,0.000,detener,0,60.8,0.00,62.1
+74.761,sin mano,0.000,detener,0,60.7,0.00,62.3
+74.826,sin mano,0.000,detener,0,61.5,0.00,62.4
+74.891,sin mano,0.000,detener,0,61.8,0.00,62.7
+74.956,sin mano,0.000,detener,0,61.8,0.00,62.8
+75.022,sin mano,0.000,detener,0,61.9,0.00,62.8
+75.089,sin mano,0.000,detener,0,62.4,0.00,63.3
+75.154,sin mano,0.000,detener,0,61.9,0.00,62.8
+75.279,ninguna,1.000,detener,0,119.0,0.83,121.0
+75.343,ninguna,1.000,detener,0,59.0,0.83,61.7
+75.409,ninguna,1.000,detener,0,60.1,0.83,62.2
+75.480,ninguna,1.000,detener,0,66.4,0.81,68.4
+75.544,ninguna,1.000,detener,0,57.6,0.85,61.5
+75.608,ninguna,1.000,detener,0,59.3,0.87,61.4
+75.672,ninguna,1.000,detener,0,58.9,0.85,60.9
+75.736,ninguna,1.000,detener,0,59.2,0.85,61.2
+75.800,ninguna,1.000,detener,0,58.9,0.97,61.1
+75.863,ninguna,1.000,detener,0,58.6,0.84,60.7
+75.927,ninguna,1.000,detener,0,58.5,0.81,61.0
+75.991,ninguna,1.000,detener,0,59.1,0.81,61.1
+76.054,ninguna,1.000,detener,0,58.6,0.82,60.6
+76.117,ninguna,1.000,detener,0,58.5,0.86,60.5
+76.180,ninguna,1.000,detener,0,58.4,0.82,60.4
+76.244,ninguna,1.000,detener,0,58.5,0.79,60.9
+76.308,ninguna,1.000,detener,0,59.5,0.82,61.5
+76.372,ninguna,1.000,detener,0,59.4,0.81,61.4
+76.437,ninguna,1.000,detener,0,60.0,0.83,62.1
+76.500,ninguna,1.000,detener,0,58.8,0.89,60.9
+76.564,ninguna,1.000,detener,0,58.4,0.95,60.5
+76.627,ninguna,1.000,detener,0,58.5,0.85,60.6
+76.690,ninguna,1.000,detener,0,58.5,0.80,60.5
+76.754,ninguna,1.000,detener,0,58.3,0.81,60.6
+76.818,ninguna,1.000,detener,0,58.3,0.80,60.3
+76.881,ninguna,1.000,detener,0,58.1,0.81,60.1
+76.944,ninguna,1.000,detener,0,58.1,0.80,60.2
+77.008,ninguna,1.000,detener,0,59.3,0.81,61.3
+77.071,ninguna,1.000,detener,0,58.3,0.84,60.3
+77.134,ninguna,1.000,detener,0,58.2,0.82,60.2
+77.198,ninguna,1.000,detener,0,59.5,0.87,61.6
+77.263,ninguna,1.000,detener,0,59.3,0.86,61.4
+77.326,ninguna,1.000,detener,0,58.6,0.92,61.2
+77.391,ninguna,1.000,detener,0,58.7,0.92,60.9
+77.454,ninguna,1.000,detener,0,58.8,0.79,60.8
+77.522,ninguna,1.000,detener,0,63.5,0.81,65.6
+77.586,ninguna,1.000,detener,0,58.5,0.83,60.5
+77.648,ninguna,1.000,detener,0,58.3,0.97,60.5
+77.712,ninguna,1.000,detener,0,59.4,0.83,61.4
+77.776,ninguna,1.000,detener,0,57.6,0.82,60.9
+77.839,ninguna,1.000,detener,0,58.5,0.82,60.4
+77.903,ninguna,1.000,detener,0,58.4,0.83,60.4
+77.966,ninguna,1.000,detener,0,58.2,0.95,60.4
+78.030,ninguna,1.000,detener,0,58.9,1.10,61.2
+78.093,ninguna,1.000,detener,0,56.9,1.06,60.9
+78.156,ninguna,1.000,detener,0,57.8,0.79,59.8
+78.220,ninguna,1.000,detener,0,58.1,0.86,60.2
+78.283,ninguna,1.000,detener,0,58.1,0.86,60.2
+78.347,ninguna,1.000,detener,0,58.8,0.86,61.7
+78.412,ninguna,1.000,detener,0,58.9,0.81,61.0
+78.475,ninguna,1.000,detener,0,57.8,0.85,60.5
+78.540,ninguna,1.000,detener,0,59.3,0.79,62.2
+78.603,ninguna,1.000,detener,0,58.1,0.82,60.1
+78.666,ninguna,1.000,detener,0,58.6,0.94,60.8
+78.729,ninguna,1.000,detener,0,58.7,0.81,60.8
+78.792,ninguna,1.000,detener,0,57.4,0.80,59.7
+78.856,ninguna,1.000,detener,0,58.3,0.86,60.4
+78.919,ninguna,1.000,detener,0,58.5,0.85,60.5
+78.982,ninguna,1.000,detener,0,58.1,0.89,60.1
+79.045,ninguna,1.000,detener,0,58.0,0.80,60.0
+79.108,ninguna,1.000,detener,0,57.5,0.80,60.3
+79.171,ninguna,1.000,detener,0,58.1,0.79,60.1
+79.233,ninguna,1.000,detener,0,58.3,0.83,60.4
+79.297,ninguna,1.000,detener,0,58.2,0.85,60.2
+79.360,ninguna,1.000,detener,0,58.5,0.80,60.5
+79.423,ninguna,1.000,detener,0,58.2,0.85,60.2
+79.486,ninguna,0.999,detener,0,58.5,0.86,60.5
+79.557,mano izquierda (ignorada),0.000,detener,0,67.4,0.00,68.5
+79.619,sin mano,0.000,detener,0,58.1,0.00,59.0
+79.684,sin mano,0.000,detener,0,61.3,0.00,62.2
+79.750,sin mano,0.000,detener,0,61.2,0.00,62.1
+79.815,sin mano,0.000,detener,0,61.8,0.00,62.7
+79.880,sin mano,0.000,detener,0,61.8,0.00,62.7
+79.946,sin mano,0.000,detener,0,62.6,0.00,63.6
+80.013,sin mano,0.000,detener,0,63.2,0.00,64.1
+80.078,sin mano,0.000,detener,0,61.6,0.00,62.6
+80.144,sin mano,0.000,detener,0,61.1,0.00,62.8
+80.209,sin mano,0.000,detener,0,61.0,0.00,62.4
+80.274,sin mano,0.000,detener,0,61.3,0.00,62.2
+80.338,sin mano,0.000,detener,0,61.0,0.00,61.9
+80.405,sin mano,0.000,detener,0,62.1,0.00,63.0
+80.470,sin mano,0.000,detener,0,61.5,0.00,62.4
+80.536,sin mano,0.000,detener,0,62.6,0.00,63.5
+80.601,sin mano,0.000,detener,0,61.5,0.00,62.7
+80.666,sin mano,0.000,detener,0,61.1,0.00,62.3
+80.732,sin mano,0.000,detener,0,61.6,0.00,62.5
+80.797,sin mano,0.000,detener,0,61.6,0.00,62.5
+80.862,sin mano,0.000,detener,0,61.4,0.00,62.7
+80.928,sin mano,0.000,detener,0,61.4,0.00,62.3
+80.994,sin mano,0.000,detener,0,61.5,0.00,62.7
+81.061,sin mano,0.000,detener,0,63.3,0.00,64.9
+81.132,sin mano,0.000,detener,0,66.8,0.00,68.3
+81.202,sin mano,0.000,detener,0,66.0,0.00,67.0
+81.272,sin mano,0.000,detener,0,65.4,0.00,66.3
+81.342,sin mano,0.000,detener,0,66.1,0.00,67.1
+81.409,sin mano,0.000,detener,0,63.8,0.00,64.8
+81.477,sin mano,0.000,detener,0,63.8,0.00,64.7
+81.557,sin mano,0.000,detener,0,76.3,0.00,77.2
+81.624,sin mano,0.000,detener,0,64.0,0.00,64.9
+81.690,sin mano,0.000,detener,0,62.1,0.00,63.1
+81.758,sin mano,0.000,detener,0,63.6,0.00,64.7
+81.829,sin mano,0.000,detener,0,66.5,0.00,67.6
+81.897,sin mano,0.000,detener,0,64.9,0.00,65.8
+81.967,sin mano,0.000,detener,0,66.0,0.00,66.9
+82.036,sin mano,0.000,detener,0,64.3,0.00,65.3
+82.104,sin mano,0.000,detener,0,64.9,0.00,65.9
+82.234,ninguna,1.000,detener,0,124.2,0.92,126.7
+82.303,ninguna,1.000,detener,0,62.7,0.97,65.0
+82.372,ninguna,1.000,detener,0,63.9,0.92,66.2
+82.441,ninguna,1.000,detener,0,64.6,0.93,66.9
+82.509,ninguna,1.000,detener,0,62.3,1.40,64.9
+82.578,ninguna,1.000,detener,0,62.4,0.94,65.4
+82.644,ninguna,1.000,detener,0,61.3,0.93,63.7
+82.711,ninguna,1.000,detener,0,60.8,0.95,63.3
+82.778,ninguna,1.000,detener,0,61.4,1.03,64.3
+82.844,ninguna,1.000,detener,0,60.8,0.96,63.3
+82.912,ninguna,1.000,detener,0,61.2,0.96,65.3
+82.984,ninguna,1.000,detener,0,66.0,0.85,68.2
+83.051,ninguna,1.000,detener,0,61.3,0.95,63.9
+83.122,ninguna,1.000,detener,0,64.7,1.06,67.1
+83.189,ninguna,1.000,detener,0,62.2,0.89,64.6
+83.257,ninguna,1.000,detener,0,63.1,0.99,65.4
+83.328,ninguna,1.000,detener,0,66.4,0.95,68.8
+83.400,ninguna,1.000,detener,0,67.3,0.95,69.7
+83.468,ninguna,1.000,detener,0,62.8,0.92,65.0
+83.544,ninguna,1.000,detener,0,70.6,0.94,72.9
+83.619,ninguna,1.000,detener,0,67.9,1.00,70.5
+83.686,ninguna,1.000,detener,0,60.8,0.93,63.4
+83.752,ninguna,1.000,detener,0,61.3,0.96,63.6
+83.817,ninguna,1.000,detener,0,60.4,0.83,62.5
+83.881,ninguna,1.000,detener,0,58.9,0.82,61.0
+83.945,ninguna,1.000,detener,0,59.0,0.82,61.0
+84.008,ninguna,1.000,detener,0,58.0,0.86,60.4
+84.071,ninguna,1.000,detener,0,58.2,0.81,60.2
+84.135,ninguna,1.000,detener,0,59.3,0.81,61.3
+84.203,ninguna,1.000,detener,0,63.0,0.98,65.2
+84.267,ninguna,1.000,detener,0,59.7,0.84,61.8
+84.332,ninguna,0.999,detener,0,58.9,0.79,60.9
+84.395,ninguna,0.984,detener,0,58.1,0.79,60.0
+84.459,ninguna,0.955,detener,0,57.8,0.84,60.1
+84.522,ninguna,0.568,detener,0,58.4,0.91,60.5
+84.584,sin mano,0.000,detener,0,58.7,0.00,59.9
+84.650,sin mano,0.000,detener,0,61.8,0.00,63.0
+84.715,sin mano,0.000,detener,0,62.2,0.00,63.2
+84.782,sin mano,0.000,detener,0,62.1,0.00,63.0
+84.851,sin mano,0.000,detener,0,64.7,0.00,66.0
+84.919,sin mano,0.000,detener,0,64.7,0.00,65.7
+84.990,sin mano,0.000,detener,0,66.7,0.00,67.8
+85.061,sin mano,0.000,detener,0,66.2,0.00,67.3
+85.129,sin mano,0.000,detener,0,64.9,0.00,66.0
+85.201,sin mano,0.000,detener,0,67.8,0.00,68.8
+85.268,sin mano,0.000,detener,0,62.4,0.00,63.3
+85.334,sin mano,0.000,detener,0,62.7,0.00,63.6
+85.402,sin mano,0.000,detener,0,64.3,0.00,65.2
+85.472,sin mano,0.000,detener,0,66.8,0.00,67.8
+85.542,sin mano,0.000,detener,0,65.2,0.00,66.2
+85.624,sin mano,0.000,detener,0,77.7,0.00,79.5
+85.691,sin mano,0.000,detener,0,63.1,0.00,64.0
+85.756,sin mano,0.000,detener,0,61.3,0.00,62.2
+85.822,sin mano,0.000,detener,0,62.0,0.00,63.0
+85.889,sin mano,0.000,detener,0,61.9,0.00,63.1
+85.954,sin mano,0.000,detener,0,61.0,0.00,62.0
+86.024,sin mano,0.000,detener,0,65.9,0.00,67.0
+86.090,sin mano,0.000,detener,0,62.6,0.00,63.6
+86.156,sin mano,0.000,detener,0,61.2,0.00,62.2
+86.221,sin mano,0.000,detener,0,61.7,0.00,62.6
+86.286,sin mano,0.000,detener,0,61.8,0.00,62.7
+86.353,sin mano,0.000,detener,0,62.5,0.00,63.4
+86.419,sin mano,0.000,detener,0,62.2,0.00,63.1
+86.484,sin mano,0.000,detener,0,61.7,0.00,62.6
+86.550,sin mano,0.000,detener,0,62.3,0.00,63.2
+86.616,sin mano,0.000,detener,0,62.0,0.00,63.0
+86.686,sin mano,0.000,detener,0,67.3,0.00,68.3
+86.751,sin mano,0.000,detener,0,61.7,0.00,62.6
+86.874,sin mano,0.000,detener,0,118.7,0.00,120.0
+86.996,sin mano,0.000,detener,0,118.2,0.00,119.1
+87.062,sin mano,0.000,detener,0,62.1,0.00,63.1
+87.127,sin mano,0.000,detener,0,61.8,0.00,62.7
+87.193,sin mano,0.000,detener,0,61.4,0.00,62.3
+87.259,sin mano,0.000,detener,0,61.9,0.00,63.4
+87.325,sin mano,0.000,detener,0,61.0,0.00,62.3
+87.391,sin mano,0.000,detener,0,61.5,0.00,63.2
+87.456,sin mano,0.000,detener,0,62.0,0.00,62.9
+87.522,sin mano,0.000,detener,0,61.6,0.00,62.5
+87.588,sin mano,0.000,detener,0,62.2,0.00,63.1
+87.712,ninguna,1.000,detener,0,118.9,0.88,121.0
+87.775,ninguna,1.000,detener,0,58.6,0.82,60.6
+87.839,ninguna,1.000,detener,0,59.5,0.81,61.9
+87.903,ninguna,1.000,detener,0,58.9,0.95,61.1
+87.967,ninguna,1.000,detener,0,58.1,0.94,60.3
+88.030,ninguna,1.000,detener,0,58.2,0.88,60.3
+88.093,ninguna,1.000,detener,0,58.0,1.09,60.2
+88.156,ninguna,1.000,detener,0,58.1,0.81,60.3
+88.219,ninguna,1.000,detener,0,58.3,0.82,60.4
+88.283,ninguna,1.000,detener,0,58.7,0.79,60.7
+88.346,ninguna,1.000,detener,0,58.4,0.82,60.5
+88.410,ninguna,1.000,detener,0,58.8,0.82,61.1
+88.475,ninguna,1.000,detener,0,58.8,0.83,61.2
+88.539,ninguna,1.000,detener,0,57.5,0.80,61.0
+88.617,ninguna,1.000,detener,0,72.9,0.81,74.9
+88.680,ninguna,1.000,detener,0,59.3,0.81,61.3
+88.745,ninguna,1.000,detener,0,58.9,0.95,61.2
+88.809,ninguna,1.000,detener,0,59.3,0.82,61.5
+88.872,ninguna,1.000,detener,0,57.2,0.82,59.9
+88.935,ninguna,1.000,detener,0,58.8,0.79,60.9
+89.000,ninguna,1.000,detener,0,59.2,0.90,61.3
+89.063,ninguna,1.000,detener,0,58.6,0.84,60.7
+89.129,ninguna,1.000,detener,0,60.6,0.83,62.7
+89.193,ninguna,1.000,detener,0,59.6,0.87,61.8
+89.257,ninguna,1.000,detener,0,58.7,0.86,60.7
+89.321,ninguna,1.000,detener,0,58.2,0.82,61.6
+89.384,ninguna,1.000,detener,0,58.4,0.89,60.6
+89.448,ninguna,1.000,detener,0,58.9,0.90,61.0
+89.513,ninguna,1.000,detener,0,58.9,0.86,61.0
+89.576,ninguna,1.000,detener,0,58.5,0.83,60.8
+89.639,ninguna,1.000,detener,0,57.5,0.82,60.4
+89.703,ninguna,1.000,detener,0,59.1,0.83,61.1
+89.766,ninguna,1.000,detener,0,58.5,0.83,60.5
+89.829,ninguna,1.000,detener,0,58.5,0.94,60.6
+89.893,ninguna,1.000,detener,0,58.4,0.82,60.4
+89.955,ninguna,1.000,detener,0,57.1,0.85,59.5
+90.019,ninguna,1.000,detener,0,59.0,0.81,61.0
+90.083,ninguna,1.000,detener,0,59.5,0.80,61.5
+90.146,ninguna,1.000,detener,0,58.9,0.80,60.9
+90.212,ninguna,1.000,detener,0,59.9,0.91,62.1
+90.276,ninguna,1.000,detener,0,59.0,0.87,61.1
+90.340,ninguna,1.000,detener,0,58.6,0.80,60.8
+90.403,ninguna,0.990,detener,0,58.6,0.81,60.6
+90.465,sin mano,0.000,detener,0,58.9,0.00,59.8
+90.532,sin mano,0.000,detener,0,62.3,0.00,63.3
+90.598,sin mano,0.000,detener,0,62.2,0.00,63.1
+90.664,sin mano,0.000,detener,0,62.1,0.00,63.0
+90.729,sin mano,0.000,detener,0,62.6,0.00,63.5
+90.795,sin mano,0.000,detener,0,62.0,0.00,63.0
+90.860,sin mano,0.000,detener,0,61.8,0.00,62.8
+90.926,sin mano,0.000,detener,0,61.3,0.00,62.2
+90.991,sin mano,0.000,detener,0,61.6,0.00,62.6
+91.056,sin mano,0.000,detener,0,61.2,0.00,62.5
+91.121,sin mano,0.000,detener,0,62.0,0.00,62.9
+91.187,sin mano,0.000,detener,0,61.6,0.00,62.5
+91.253,sin mano,0.000,detener,0,62.0,0.00,62.9
+91.319,sin mano,0.000,detener,0,62.2,0.00,63.1
+91.384,sin mano,0.000,detener,0,61.3,0.00,62.2
+91.449,sin mano,0.000,detener,0,61.7,0.00,62.6
+91.515,sin mano,0.000,detener,0,62.0,0.00,63.0
+91.589,sin mano,0.000,detener,0,69.8,0.00,70.7
+91.654,sin mano,0.000,detener,0,61.0,0.00,62.0
+91.719,sin mano,0.000,detener,0,61.9,0.00,62.8
+91.784,sin mano,0.000,detener,0,61.9,0.00,62.8
+91.853,sin mano,0.000,detener,0,63.5,0.00,64.6
+91.917,sin mano,0.000,detener,0,61.7,0.00,62.6
+91.983,sin mano,0.000,detener,0,61.9,0.00,63.1
+92.049,sin mano,0.000,detener,0,61.9,0.00,63.0
+92.116,sin mano,0.000,detener,0,63.2,0.00,64.1
+92.182,sin mano,0.000,detener,0,62.1,0.00,63.1
+92.248,sin mano,0.000,detener,0,62.0,0.00,63.0
+92.313,sin mano,0.000,detener,0,61.8,0.00,62.8
+92.379,sin mano,0.000,detener,0,61.7,0.00,62.8
+92.446,sin mano,0.000,detener,0,62.5,0.00,63.4
+92.514,sin mano,0.000,detener,0,64.1,0.00,65.1
+92.638,ninguna,1.000,detener,0,119.3,0.81,121.3
+92.702,ninguna,1.000,detener,0,59.0,0.84,61.0
+92.765,ninguna,1.000,detener,0,58.6,1.05,60.9
+92.829,ninguna,1.000,detener,0,58.6,0.86,60.6
+92.891,ninguna,1.000,detener,0,58.3,0.79,60.3
+92.957,ninguna,1.000,detener,0,59.1,1.07,61.6
+93.020,ninguna,1.000,detener,0,57.4,0.79,60.1
+93.083,ninguna,1.000,detener,0,58.4,0.81,60.4
+93.146,ninguna,1.000,detener,0,58.5,0.81,60.5
+93.210,ninguna,1.000,detener,0,58.4,0.84,62.0
+93.275,ninguna,1.000,detener,0,58.9,0.93,61.4
+93.338,ninguna,1.000,detener,0,58.6,0.84,60.6
+93.402,ninguna,1.000,detener,0,58.8,0.81,60.8
+93.466,ninguna,1.000,detener,0,58.7,0.82,60.7
+93.529,ninguna,1.000,detener,0,58.5,0.81,60.5
+93.604,ninguna,1.000,detener,0,70.8,0.82,72.8
+93.669,ninguna,1.000,detener,0,58.8,0.83,60.8
+93.733,ninguna,1.000,detener,0,59.1,0.81,61.1
+93.797,ninguna,1.000,detener,0,59.0,0.80,61.1
+93.861,ninguna,1.000,detener,0,58.4,0.81,60.5
+93.924,ninguna,1.000,detener,0,58.8,0.81,60.8
+93.988,ninguna,1.000,detener,0,58.5,0.82,60.8
+94.051,ninguna,1.000,detener,0,58.5,0.81,60.5
+94.114,ninguna,1.000,detener,0,58.8,0.79,60.8
+94.179,ninguna,1.000,detener,0,58.9,0.80,61.0
+94.243,ninguna,1.000,detener,0,59.1,0.92,61.4
+94.307,ninguna,1.000,detener,0,59.7,0.81,61.8
+94.370,ninguna,1.000,detener,0,57.3,0.80,59.7
+94.435,ninguna,1.000,detener,0,58.4,0.82,60.7
+94.498,ninguna,1.000,detener,0,58.6,0.82,60.8
+94.563,ninguna,1.000,detener,0,59.1,0.83,61.1
+94.630,ninguna,1.000,detener,0,63.3,0.81,65.4
+94.694,ninguna,1.000,detener,0,58.7,0.82,60.7
+94.759,ninguna,1.000,detener,0,59.8,0.85,61.8
+94.823,ninguna,0.998,detener,0,58.5,0.81,60.5
+94.885,ninguna,0.999,detener,0,57.2,0.79,59.7
+94.949,ninguna,0.996,detener,0,59.7,0.81,61.7
+95.013,ninguna,0.999,detener,0,59.0,0.82,61.3
+95.076,ninguna,0.998,detener,0,58.3,0.83,60.4
+95.140,ninguna,1.000,detener,0,59.1,0.82,61.1
+95.202,sin mano,0.000,detener,0,58.2,0.00,59.3
+95.268,sin mano,0.000,detener,0,62.1,0.00,62.9
+95.334,sin mano,0.000,detener,0,62.1,0.00,63.2
+95.399,sin mano,0.000,detener,0,61.4,0.00,62.3
+95.464,sin mano,0.000,detener,0,61.7,0.00,62.6
+95.530,sin mano,0.000,detener,0,62.4,0.00,63.4
+95.596,sin mano,0.000,detener,0,61.9,0.00,62.9
+95.673,sin mano,0.000,detener,0,72.6,0.00,73.5
+95.739,sin mano,0.000,detener,0,61.7,0.00,63.8
+95.805,sin mano,0.000,detener,0,61.3,0.00,62.7
+95.871,sin mano,0.000,detener,0,61.9,0.00,63.6
+95.939,sin mano,0.000,detener,0,61.7,0.00,63.9
+96.004,sin mano,0.000,detener,0,60.6,0.00,62.8
+96.070,sin mano,0.000,detener,0,61.3,0.00,62.8
+96.136,sin mano,0.000,detener,0,61.9,0.00,62.8
+96.201,sin mano,0.000,detener,0,61.3,0.00,62.6
+96.268,sin mano,0.000,detener,0,62.1,0.00,63.0
+96.334,sin mano,0.000,detener,0,62.1,0.00,63.0
+96.399,sin mano,0.000,detener,0,61.5,0.00,62.4
+96.465,sin mano,0.000,detener,0,61.7,0.00,62.9
+96.531,sin mano,0.000,detener,0,62.2,0.00,63.1
+96.596,sin mano,0.000,detener,0,61.7,0.00,62.7
+96.663,sin mano,0.000,detener,0,62.6,0.00,63.5
+96.729,sin mano,0.000,detener,0,62.3,0.00,63.3
+96.795,sin mano,0.000,detener,0,61.9,0.00,63.4
+96.860,sin mano,0.000,detener,0,61.4,0.00,62.3
+96.925,sin mano,0.000,detener,0,61.5,0.00,62.7
+96.991,sin mano,0.000,detener,0,61.8,0.00,62.8
+97.057,sin mano,0.000,detener,0,61.5,0.00,62.4
+97.123,sin mano,0.000,detener,0,62.3,0.00,63.3
+97.188,sin mano,0.000,detener,0,61.2,0.00,62.3
+97.253,sin mano,0.000,detener,0,61.1,0.00,62.4
+97.318,sin mano,0.000,detener,0,61.3,0.00,62.3
+97.384,sin mano,0.000,detener,0,62.1,0.00,63.0
+97.450,sin mano,0.000,detener,0,61.6,0.00,62.9
+97.516,sin mano,0.000,detener,0,62.0,0.00,63.0
+97.581,sin mano,0.000,detener,0,61.9,0.00,62.8
+97.662,sin mano,0.000,detener,0,76.7,0.00,77.6
+97.728,sin mano,0.000,detener,0,62.5,0.00,63.5
+97.794,sin mano,0.000,detener,0,61.6,0.00,62.5
+97.860,sin mano,0.000,detener,0,62.2,0.00,63.1
+97.926,sin mano,0.000,detener,0,61.2,0.00,62.2
+98.050,retroceder,0.998,detener,0,119.3,0.82,121.3
+98.113,ninguna,1.000,detener,0,58.3,0.81,60.3
+98.176,ninguna,1.000,detener,0,58.7,0.84,60.7
+98.239,ninguna,1.000,detener,0,57.8,0.80,59.8
+98.303,ninguna,1.000,detener,0,57.8,0.80,60.0
+98.366,ninguna,1.000,detener,0,58.2,0.86,60.2
+98.429,ninguna,1.000,detener,0,58.1,0.82,60.1
+98.492,ninguna,1.000,detener,0,58.8,0.81,60.9
+98.558,ninguna,1.000,detener,0,59.5,0.90,61.8
+98.621,ninguna,1.000,detener,0,57.9,0.81,59.9
+98.694,ninguna,1.000,detener,0,67.7,0.83,70.4
+98.757,ninguna,1.000,detener,0,58.0,0.81,60.0
+98.820,ninguna,1.000,detener,0,58.3,0.79,60.3
+98.882,ninguna,1.000,detener,0,57.9,0.80,59.9
+98.946,ninguna,1.000,detener,0,58.3,0.80,60.3
+99.009,ninguna,1.000,detener,0,58.7,0.79,60.7
+99.072,ninguna,1.000,detener,0,58.8,0.80,60.8
+99.135,ninguna,1.000,detener,0,58.3,0.81,60.5
+99.200,ninguna,1.000,detener,0,58.8,0.81,60.8
+99.263,ninguna,1.000,detener,0,59.1,0.80,61.1
+99.326,ninguna,1.000,detener,0,57.8,0.82,59.8
+99.390,ninguna,1.000,detener,0,58.3,0.81,60.3
+99.453,ninguna,1.000,detener,0,58.3,0.87,60.3
+99.516,ninguna,1.000,detener,0,58.8,0.81,60.7
+99.579,ninguna,1.000,detener,0,58.3,0.82,60.3
+99.644,ninguna,1.000,detener,0,58.7,0.82,60.7
+99.708,ninguna,1.000,detener,0,59.0,0.89,61.1
+99.771,ninguna,1.000,detener,0,58.2,0.82,60.2
+99.835,ninguna,1.000,detener,0,58.3,0.81,61.8
+99.898,ninguna,1.000,detener,0,58.3,0.82,60.2
+99.961,ninguna,1.000,detener,0,58.2,0.81,60.2
+100.024,ninguna,1.000,detener,0,58.2,0.92,60.3
+100.087,ninguna,1.000,detener,0,58.7,0.83,60.7
+100.151,ninguna,1.000,detener,0,58.1,0.82,60.4
+100.214,ninguna,1.000,detener,0,58.0,0.82,60.0
+100.277,ninguna,1.000,detener,0,58.6,0.83,60.6
+100.341,ninguna,1.000,detener,0,58.9,0.92,61.0
+100.404,ninguna,1.000,detener,0,58.1,0.80,60.0
+100.468,ninguna,1.000,detener,0,57.5,0.80,60.8
+100.532,ninguna,1.000,detener,0,59.2,0.81,61.2
+100.595,mano izquierda (ignorada),0.000,detener,0,59.2,0.00,60.2
+100.669,sin mano,0.000,detener,0,70.2,0.00,71.1
+100.736,sin mano,0.000,detener,0,62.0,0.00,62.9
+100.802,sin mano,0.000,detener,0,61.9,0.00,63.1
+100.868,sin mano,0.000,detener,0,62.3,0.00,63.3
+100.933,sin mano,0.000,detener,0,62.0,0.00,62.9
+100.999,sin mano,0.000,detener,0,61.8,0.00,62.7
+101.065,sin mano,0.000,detener,0,62.1,0.00,63.3
+101.131,sin mano,0.000,detener,0,62.1,0.00,63.5
+101.195,sin mano,0.000,detener,0,61.6,0.00,62.5
+101.261,sin mano,0.000,detener,0,62.1,0.00,63.1
+101.326,sin mano,0.000,detener,0,61.5,0.00,62.4
+101.392,sin mano,0.000,detener,0,62.8,0.00,63.7
+101.457,sin mano,0.000,detener,0,61.5,0.00,62.4
+101.522,sin mano,0.000,detener,0,62.0,0.00,62.9
+101.589,sin mano,0.000,detener,0,62.5,0.00,63.5
+101.660,sin mano,0.000,detener,0,67.6,0.00,68.5
+101.728,sin mano,0.000,detener,0,62.5,0.00,63.5
+101.793,sin mano,0.000,detener,0,62.0,0.00,62.9
+101.859,sin mano,0.000,detener,0,61.2,0.00,62.1
+101.924,sin mano,0.000,detener,0,61.3,0.00,62.2
+101.990,sin mano,0.000,detener,0,62.2,0.00,63.1
+102.055,sin mano,0.000,detener,0,61.1,0.00,62.0
+102.120,sin mano,0.000,detener,0,60.9,0.00,62.2
+102.186,sin mano,0.000,detener,0,61.7,0.00,63.1
+102.252,sin mano,0.000,detener,0,61.8,0.00,63.2
+102.318,sin mano,0.000,detener,0,61.6,0.00,62.5
+102.383,sin mano,0.000,detener,0,61.2,0.00,62.1
+102.449,sin mano,0.000,detener,0,62.0,0.00,62.9
+102.515,sin mano,0.000,detener,0,62.1,0.00,63.4
+102.581,sin mano,0.000,detener,0,62.5,0.00,63.4
+102.647,sin mano,0.000,detener,0,62.5,0.00,63.4
+102.717,sin mano,0.000,detener,0,66.7,0.00,67.6
+102.782,sin mano,0.000,detener,0,61.2,0.00,62.4
+102.847,sin mano,0.000,detener,0,61.2,0.00,62.1
+102.913,sin mano,0.000,detener,0,62.3,0.00,63.3
+102.979,sin mano,0.000,detener,0,62.0,0.00,63.1
+103.101,sin mano,0.000,detener,0,118.6,0.00,119.5
+103.166,sin mano,0.000,detener,0,61.5,0.00,62.4
+103.290,ninguna,0.948,detener,0,119.2,1.08,121.5
+103.353,ninguna,1.000,detener,0,58.7,0.82,60.8
+103.418,ninguna,1.000,detener,0,58.4,0.86,60.9
+103.481,ninguna,1.000,detener,0,58.3,0.81,60.4
+103.546,ninguna,1.000,detener,0,59.9,1.00,62.1
+103.610,ninguna,1.000,detener,0,59.3,0.81,61.4
+103.681,ninguna,1.000,detener,0,66.4,0.91,68.6
+103.749,ninguna,1.000,detener,0,62.8,0.84,64.9
+103.812,ninguna,1.000,detener,0,58.6,0.79,60.5
+103.876,ninguna,1.000,detener,0,58.8,0.81,60.9
+103.940,ninguna,1.000,detener,0,58.9,0.93,61.0
+104.003,ninguna,1.000,detener,0,58.4,0.79,60.4
+104.066,ninguna,1.000,detener,0,57.7,0.81,60.2
+104.129,ninguna,1.000,detener,0,58.6,0.82,60.6
+104.193,ninguna,1.000,detener,0,58.1,0.83,60.1
+104.257,ninguna,1.000,detener,0,59.0,0.83,61.1
+104.320,ninguna,1.000,detener,0,58.9,0.82,60.9
+104.383,ninguna,1.000,detener,0,57.5,0.79,59.7
+104.447,ninguna,1.000,detener,0,57.8,0.83,59.9
+104.511,ninguna,1.000,detener,0,59.0,0.96,61.1
+104.574,ninguna,1.000,detener,0,58.9,0.83,60.9
+104.638,ninguna,1.000,detener,0,59.0,0.82,61.0
+104.714,ninguna,1.000,detener,0,70.8,0.80,73.1
+104.778,ninguna,1.000,detener,0,59.0,0.82,61.0
+104.842,ninguna,1.000,detener,0,59.0,0.84,61.3
+104.908,ninguna,1.000,detener,0,61.5,0.79,63.6
+104.972,ninguna,1.000,detener,0,58.2,0.84,60.2
+105.035,ninguna,1.000,detener,0,58.7,0.81,60.7
+105.099,ninguna,1.000,detener,0,58.0,0.81,60.7
+105.163,ninguna,1.000,detener,0,58.4,0.84,60.4
+105.226,ninguna,1.000,detener,0,58.4,0.90,60.5
+105.289,ninguna,1.000,detener,0,58.1,1.00,60.3
+105.352,ninguna,0.417,detener,0,58.1,0.85,60.2
+105.417,ninguna,0.697,detener,0,60.1,0.83,62.7
+105.482,sin mano,0.000,detener,0,59.7,0.00,61.1
+105.548,sin mano,0.000,detener,0,62.2,0.00,63.1
+105.670,sin mano,0.000,detener,0,118.4,0.00,119.3
+105.735,sin mano,0.000,detener,0,61.5,0.00,62.8
+105.802,sin mano,0.000,detener,0,60.9,0.00,63.5
+105.869,sin mano,0.000,detener,0,61.7,0.00,63.3
+105.934,sin mano,0.000,detener,0,61.3,0.00,62.9
+106.000,sin mano,0.000,detener,0,61.2,0.00,62.2
+106.065,sin mano,0.000,detener,0,61.5,0.00,62.4
+106.131,sin mano,0.000,detener,0,62.1,0.00,63.0
+106.196,sin mano,0.000,detener,0,61.9,0.00,62.9
+106.263,sin mano,0.000,detener,0,62.2,0.00,63.1
+106.328,sin mano,0.000,detener,0,61.8,0.00,62.7
+106.394,sin mano,0.000,detener,0,61.6,0.00,62.6
+106.460,sin mano,0.000,detener,0,61.9,0.00,63.1
+106.526,sin mano,0.000,detener,0,62.6,0.00,63.5
+106.592,sin mano,0.000,detener,0,62.8,0.00,63.8
+106.658,sin mano,0.000,detener,0,61.3,0.00,62.3
+106.723,sin mano,0.000,detener,0,62.4,0.00,63.4
+106.790,sin mano,0.000,detener,0,62.1,0.00,63.1
+106.856,sin mano,0.000,detener,0,62.2,0.00,63.1
+106.922,sin mano,0.000,detener,0,62.1,0.00,63.0
+106.987,sin mano,0.000,detener,0,61.6,0.00,62.5
+107.052,sin mano,0.000,detener,0,61.5,0.00,62.4
+107.117,sin mano,0.000,detener,0,61.3,0.00,62.8
+107.183,sin mano,0.000,detener,0,61.3,0.00,62.9
+107.250,sin mano,0.000,detener,0,61.3,0.00,63.0
+107.315,sin mano,0.000,detener,0,61.5,0.00,62.4
+107.382,sin mano,0.000,detener,0,63.6,0.00,64.5
+107.447,sin mano,0.000,detener,0,61.9,0.00,62.8
+107.512,sin mano,0.000,detener,0,61.8,0.00,62.8
+107.578,sin mano,0.000,detener,0,61.8,0.00,62.8
+107.645,sin mano,0.000,detener,0,61.9,0.00,63.0
+107.712,sin mano,0.000,detener,0,63.0,0.00,63.9
+107.777,sin mano,0.000,detener,0,61.9,0.00,62.8
+107.844,sin mano,0.000,detener,0,62.7,0.00,63.6
+107.909,sin mano,0.000,detener,0,62.0,0.00,62.9
+108.031,sin mano,0.000,detener,0,118.5,0.00,119.4
+108.096,sin mano,0.000,detener,0,61.7,0.00,62.6
+108.221,ninguna,1.000,detener,0,120.3,1.15,122.7
+108.284,ninguna,1.000,detener,0,58.6,1.00,60.8
+108.349,ninguna,1.000,detener,0,58.2,1.05,61.2
+108.411,ninguna,1.000,detener,0,57.9,0.81,59.9
+108.475,ninguna,1.000,detener,0,58.2,0.99,60.5
+108.539,ninguna,1.000,detener,0,58.6,0.85,60.7
+108.604,ninguna,1.000,detener,0,59.0,0.86,61.1
+108.668,ninguna,1.000,detener,0,59.0,0.90,61.2
+108.731,ninguna,1.000,detener,0,58.2,0.79,60.9
+108.794,ninguna,1.000,detener,0,57.8,0.79,59.8
+108.859,ninguna,1.000,detener,0,58.8,0.81,61.4
+108.923,ninguna,1.000,detener,0,59.0,0.81,61.6
+108.986,ninguna,1.000,detener,0,57.9,0.80,60.6
+109.049,ninguna,1.000,detener,0,57.8,0.84,61.3
+109.112,ninguna,1.000,detener,0,58.2,0.85,60.3
+109.176,ninguna,1.000,detener,0,58.9,0.86,61.0
+109.239,ninguna,1.000,detener,0,59.2,0.82,61.2
+109.303,ninguna,1.000,detener,0,58.4,0.85,60.5
+109.366,ninguna,1.000,detener,0,58.8,0.79,60.8
+109.430,ninguna,1.000,detener,0,58.4,0.83,60.8
+109.494,ninguna,1.000,detener,0,58.5,1.01,60.7
+109.557,ninguna,1.000,detener,0,58.5,0.84,60.5
+109.621,ninguna,1.000,detener,0,59.1,0.94,61.3
+109.684,ninguna,1.000,detener,0,58.4,0.81,60.4
+109.748,ninguna,1.000,detener,0,58.4,0.81,61.1
+109.811,ninguna,1.000,detener,0,58.0,0.94,60.1
+109.873,ninguna,0.939,detener,0,58.0,0.79,60.0
+109.937,ninguna,0.934,detener,0,58.5,0.97,60.7
+110.000,ninguna,1.000,detener,0,58.4,0.81,60.4
+110.063,ninguna,0.891,detener,0,57.9,0.84,60.3
+110.124,sin mano,0.000,detener,0,57.6,0.00,58.5
+110.246,sin mano,0.000,detener,0,118.9,0.00,119.8
+110.312,sin mano,0.000,detener,0,61.8,0.00,62.7
+110.378,sin mano,0.000,detener,0,61.2,0.00,62.1
+110.443,sin mano,0.000,detener,0,61.9,0.00,62.8
+110.509,sin mano,0.000,detener,0,62.9,0.00,63.9
+110.574,sin mano,0.000,detener,0,61.6,0.00,62.5
+110.640,sin mano,0.000,detener,0,62.9,0.00,63.8
+110.708,sin mano,0.000,detener,0,62.6,0.00,63.5
+110.779,sin mano,0.000,detener,0,64.3,0.00,66.9
+110.844,sin mano,0.000,detener,0,61.7,0.00,62.8
+110.910,sin mano,0.000,detener,0,61.9,0.00,62.9
+110.976,sin mano,0.000,detener,0,61.9,0.00,62.8
+111.043,sin mano,0.000,detener,0,62.3,0.00,63.2
+111.109,sin mano,0.000,detener,0,62.3,0.00,63.2
+111.175,sin mano,0.000,detener,0,62.2,0.00,63.2
+111.241,sin mano,0.000,detener,0,62.8,0.00,63.7
+111.307,sin mano,0.000,detener,0,62.5,0.00,63.5
+111.372,sin mano,0.000,detener,0,61.5,0.00,62.5
+111.496,sin mano,0.000,detener,0,120.2,0.00,121.5
+111.620,sin mano,0.000,detener,0,120.0,0.00,120.9
+111.687,sin mano,0.000,detener,0,62.3,0.00,63.6
+111.756,sin mano,0.000,detener,0,65.7,0.00,66.6
+111.823,sin mano,0.000,detener,0,62.0,0.00,63.0
+111.947,ninguna,0.541,detener,0,119.4,0.82,121.4
+112.011,ninguna,0.637,detener,0,59.1,0.84,61.2
+112.074,ninguna,1.000,detener,0,58.7,0.81,60.7
+112.138,ninguna,1.000,detener,0,59.4,0.83,61.5
+112.201,ninguna,1.000,detener,0,58.8,0.81,60.8
+112.266,ninguna,1.000,detener,0,58.5,0.81,61.0
+112.329,ninguna,1.000,detener,0,58.4,0.79,60.8
+112.394,ninguna,1.000,detener,0,59.0,0.83,61.4
+112.457,ninguna,1.000,detener,0,58.8,0.82,60.9
+112.522,ninguna,1.000,detener,0,59.0,0.81,61.1
+112.587,ninguna,1.000,detener,0,59.8,0.92,62.0
+112.651,ninguna,1.000,detener,0,59.3,0.81,61.5
+112.715,ninguna,1.000,detener,0,57.7,0.82,61.6
+112.779,ninguna,1.000,detener,0,59.1,0.81,61.5
+112.842,ninguna,1.000,detener,0,58.6,0.82,60.6
+112.905,ninguna,1.000,detener,0,58.9,0.80,60.9
+112.970,ninguna,1.000,detener,0,59.1,0.91,61.2
+113.034,ninguna,1.000,detener,0,59.0,0.80,61.0
+113.098,ninguna,1.000,detener,0,58.6,0.81,61.0
+113.161,ninguna,1.000,detener,0,58.5,0.84,60.5
+113.226,ninguna,1.000,detener,0,60.4,0.81,62.5
+113.289,ninguna,1.000,detener,0,58.9,0.84,60.9
+113.353,ninguna,1.000,detener,0,59.7,0.80,61.7
+113.418,ninguna,1.000,detener,0,59.2,0.81,61.2
+113.481,ninguna,1.000,detener,0,58.8,0.80,60.8
+113.545,ninguna,1.000,detener,0,58.1,0.81,60.5
+113.609,ninguna,1.000,detener,0,58.4,0.82,60.8
+113.673,ninguna,1.000,detener,0,58.5,0.84,60.7
+113.749,ninguna,1.000,detener,0,71.1,0.81,73.5
+113.812,ninguna,1.000,detener,0,58.1,0.82,60.5
+113.875,ninguna,0.997,detener,0,58.6,0.82,60.6
+113.938,ninguna,0.996,detener,0,58.2,0.82,60.4
+114.001,ninguna,0.999,detener,0,58.5,0.80,60.4
+114.064,ninguna,0.988,detener,0,58.3,0.83,60.4
+114.125,sin mano,0.000,detener,0,57.9,0.00,58.8
+114.191,sin mano,0.000,detener,0,61.8,0.00,62.7
+114.258,sin mano,0.000,detener,0,62.6,0.00,63.5
+114.324,sin mano,0.000,detener,0,62.2,0.00,63.2
+114.390,sin mano,0.000,detener,0,62.1,0.00,63.0
+114.455,sin mano,0.000,detener,0,61.2,0.00,62.1
+114.521,sin mano,0.000,detener,0,62.5,0.00,63.4
+114.587,sin mano,0.000,detener,0,62.1,0.00,63.2
+114.653,sin mano,0.000,detener,0,62.0,0.00,63.0
+114.719,sin mano,0.000,detener,0,62.4,0.00,63.7
+114.785,sin mano,0.000,detener,0,61.5,0.00,62.4
+114.850,sin mano,0.000,detener,0,61.9,0.00,62.8
+114.916,sin mano,0.000,detener,0,61.2,0.00,62.5
+114.981,sin mano,0.000,detener,0,61.2,0.00,62.4
+115.047,sin mano,0.000,detener,0,62.0,0.00,62.9
+115.114,sin mano,0.000,detener,0,64.0,0.00,64.9
+115.180,sin mano,0.000,detener,0,60.8,0.00,62.4
+115.246,sin mano,0.000,detener,0,62.0,0.00,62.9
+115.312,sin mano,0.000,detener,0,62.7,0.00,63.7
+115.377,sin mano,0.000,detener,0,61.6,0.00,62.5
+115.442,sin mano,0.000,detener,0,61.6,0.00,62.5
+115.565,ninguna,0.500,detener,0,118.7,1.00,120.9
+115.630,sin mano,0.000,detener,0,59.8,0.00,61.2
+115.700,sin mano,0.000,detener,0,65.9,0.00,66.9
+115.831,ninguna,0.588,detener,0,126.3,0.79,128.5
+115.894,ninguna,0.573,detener,0,58.6,0.81,60.6
+115.957,ninguna,0.680,detener,0,58.3,0.85,60.5
+116.020,ninguna,0.504,detener,0,58.5,0.83,60.6
+116.083,ninguna,0.529,detener,0,58.8,0.79,60.8
+116.148,ninguna,0.502,detener,0,59.1,0.80,61.1
+116.211,ninguna,0.523,detener,0,57.6,0.81,60.4
+116.274,ninguna,0.502,detener,0,58.5,0.81,60.5
+116.337,ninguna,0.544,detener,0,58.5,0.81,60.5
+116.400,ninguna,0.517,detener,0,58.2,0.83,60.2
+116.463,ninguna,0.515,detener,0,58.4,0.80,60.4
+116.526,ninguna,0.507,detener,0,58.7,0.82,60.7
+116.589,ninguna,0.521,detener,0,58.3,0.82,60.5
+116.654,ninguna,0.505,detener,0,60.2,0.88,62.2
+116.721,ninguna,0.538,detener,0,61.5,0.83,63.6
+116.784,ninguna,0.548,detener,0,58.4,0.82,60.4
+116.847,ninguna,0.572,detener,0,58.6,0.82,60.6
+116.910,ninguna,0.573,detener,0,58.1,0.81,60.1
+116.973,ninguna,0.593,detener,0,58.4,1.08,60.6
+117.036,ninguna,0.592,detener,0,58.5,0.81,60.4
+117.099,ninguna,0.585,detener,0,58.1,0.84,60.1
+117.162,avanzar,0.614,detener,0,58.2,0.83,60.7
+117.225,ninguna,0.581,detener,0,58.1,0.80,60.1
+117.288,avanzar,0.609,detener,0,58.9,0.81,61.0
+117.351,avanzar,0.655,detener,0,58.1,0.89,60.2
+117.414,avanzar,0.756,detener,0,58.6,0.82,60.6
+117.476,ninguna,0.596,detener,0,57.6,0.79,59.9
+117.541,avanzar,0.659,detener,0,59.6,0.81,61.6
+117.605,avanzar,0.622,detener,0,58.9,0.81,61.2
+117.670,avanzar,0.926,detener,0,60.3,0.79,62.3
+117.735,avanzar,0.780,avanzar,1,58.5,0.81,61.0
+117.809,sin mano,0.000,avanzar,0,70.2,0.00,71.6
+117.874,sin mano,0.000,avanzar,0,61.9,0.00,62.8
+117.941,sin mano,0.000,avanzar,0,62.9,0.00,63.8
+118.007,sin mano,0.000,detener,1,62.2,0.00,63.2
+118.074,sin mano,0.000,detener,0,63.0,0.00,64.0
+118.140,sin mano,0.000,detener,0,62.3,0.00,63.3
+118.206,sin mano,0.000,detener,0,62.8,0.00,63.7
+118.273,sin mano,0.000,detener,0,62.6,0.00,63.6
+118.340,sin mano,0.000,detener,0,63.7,0.00,64.6
+118.405,sin mano,0.000,detener,0,61.6,0.00,62.5
+118.470,sin mano,0.000,detener,0,61.2,0.00,62.1
+118.536,sin mano,0.000,detener,0,62.5,0.00,63.4
+118.602,sin mano,0.000,detener,0,62.0,0.00,62.9
+118.667,sin mano,0.000,detener,0,62.0,0.00,62.9
+118.735,sin mano,0.000,detener,0,63.1,0.00,64.1
+118.801,sin mano,0.000,detener,0,62.7,0.00,63.6
+118.867,sin mano,0.000,detener,0,62.4,0.00,63.3
+118.932,sin mano,0.000,detener,0,62.0,0.00,62.9
+118.998,sin mano,0.000,detener,0,61.8,0.00,62.8
+119.064,sin mano,0.000,detener,0,61.5,0.00,62.6
+119.130,sin mano,0.000,detener,0,62.1,0.00,63.7
+119.197,sin mano,0.000,detener,0,61.4,0.00,63.1
+119.263,sin mano,0.000,detener,0,62.2,0.00,63.6
+119.329,sin mano,0.000,detener,0,62.4,0.00,63.3
+119.395,sin mano,0.000,detener,0,62.0,0.00,62.9
+119.461,sin mano,0.000,detener,0,63.0,0.00,63.9
+119.584,sin mano,0.000,detener,0,118.2,0.00,119.1
+119.649,sin mano,0.000,detener,0,61.5,0.00,62.4
+119.715,sin mano,0.000,detener,0,62.4,0.00,63.4
+119.850,ninguna,0.999,detener,0,130.3,0.93,132.8
+119.914,ninguna,1.000,detener,0,58.6,0.81,60.6
+119.978,ninguna,1.000,detener,0,58.0,0.80,61.3
+120.042,ninguna,1.000,detener,0,58.1,0.81,60.2
+120.105,ninguna,1.000,detener,0,58.4,0.80,60.5
+120.168,ninguna,1.000,detener,0,58.7,0.82,60.8
+120.232,ninguna,1.000,detener,0,58.2,0.82,60.4
+120.294,ninguna,1.000,detener,0,58.0,0.82,60.6
+120.359,ninguna,1.000,detener,0,59.9,0.79,61.9
+120.422,ninguna,1.000,detener,0,58.1,0.81,60.1
+120.485,ninguna,1.000,detener,0,58.4,0.82,60.5
+120.548,ninguna,1.000,detener,0,58.5,0.80,60.5
+120.611,ninguna,1.000,detener,0,57.8,0.79,60.1
+120.674,ninguna,1.000,detener,0,59.2,0.80,61.1
+120.739,ninguna,1.000,detener,0,58.5,0.79,60.9
+120.802,ninguna,1.000,detener,0,58.6,0.80,60.7
+120.865,ninguna,1.000,detener,0,58.1,0.80,60.1
+120.928,ninguna,1.000,detener,0,57.9,0.85,60.3
+120.990,ninguna,1.000,detener,0,57.8,0.81,59.8
+121.054,ninguna,1.000,detener,0,58.5,0.83,60.5
+121.117,ninguna,1.000,detener,0,58.7,0.81,60.7
+121.181,ninguna,1.000,detener,0,58.5,0.87,60.5
+121.244,ninguna,1.000,detener,0,58.1,0.83,60.4
+121.308,ninguna,1.000,detener,0,59.7,0.86,61.7
+121.371,ninguna,1.000,detener,0,57.7,0.79,59.7
+121.434,ninguna,1.000,detener,0,58.5,0.83,60.8
+121.497,ninguna,1.000,detener,0,58.8,0.80,60.8
+121.561,ninguna,1.000,detener,0,58.3,0.84,60.4
+121.624,ninguna,1.000,detener,0,58.2,0.82,60.2
+121.688,ninguna,1.000,detener,0,59.2,0.83,61.2
+121.761,ninguna,1.000,detener,0,65.8,3.40,70.5
+121.825,ninguna,1.000,detener,0,58.8,0.82,60.8
+121.890,ninguna,1.000,detener,0,58.7,0.81,60.7
+121.954,ninguna,1.000,detener,0,58.9,0.82,60.9
+122.018,ninguna,1.000,detener,0,59.0,0.81,61.3
+122.082,ninguna,1.000,detener,0,59.7,0.83,61.7
+122.146,ninguna,0.941,detener,0,58.6,0.80,60.6
+122.209,detener,0.746,detener,0,58.1,0.83,60.5
+122.272,ninguna,0.606,detener,0,58.4,0.82,60.4
+122.334,sin mano,0.000,detener,0,58.6,0.00,59.5
+122.400,sin mano,0.000,detener,0,61.7,0.00,62.9
+122.466,sin mano,0.000,detener,0,62.2,0.00,63.3
+122.531,sin mano,0.000,detener,0,61.7,0.00,62.6
+122.596,sin mano,0.000,detener,0,61.6,0.00,62.7
+122.663,sin mano,0.000,detener,0,61.8,0.00,63.3
+122.729,sin mano,0.000,detener,0,62.0,0.00,63.9
+122.796,sin mano,0.000,detener,0,61.4,0.00,63.2
+122.862,sin mano,0.000,detener,0,61.6,0.00,62.9
+122.927,sin mano,0.000,detener,0,61.6,0.00,62.6
+122.993,sin mano,0.000,detener,0,62.9,0.00,63.8
+123.058,sin mano,0.000,detener,0,61.9,0.00,62.8
+123.124,sin mano,0.000,detener,0,61.7,0.00,62.6
+123.190,sin mano,0.000,detener,0,62.3,0.00,63.3
+123.256,sin mano,0.000,detener,0,62.0,0.00,63.0
+123.321,sin mano,0.000,detener,0,61.6,0.00,62.5
+123.386,sin mano,0.000,detener,0,61.6,0.00,62.5
+123.452,sin mano,0.000,detener,0,61.9,0.00,62.9
+123.518,sin mano,0.000,detener,0,62.2,0.00,63.1
+123.584,sin mano,0.000,detener,0,62.1,0.00,62.9
+123.649,sin mano,0.000,detener,0,61.7,0.00,62.7
+123.714,sin mano,0.000,detener,0,62.3,0.00,63.2
+123.787,sin mano,0.000,detener,0,68.8,0.00,69.7
+123.853,sin mano,0.000,detener,0,61.6,0.00,62.8
+123.920,sin mano,0.000,detener,0,62.1,0.00,63.0
+123.986,sin mano,0.000,detener,0,62.1,0.00,63.0
+124.053,sin mano,0.000,detener,0,63.1,0.00,64.0
+124.118,sin mano,0.000,detener,0,61.8,0.00,62.8
+124.184,sin mano,0.000,detener,0,61.4,0.00,62.3
+124.250,sin mano,0.000,detener,0,62.2,0.00,63.1
+124.316,sin mano,0.000,detener,0,62.3,0.00,63.3

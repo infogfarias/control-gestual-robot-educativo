@@ -2,7 +2,7 @@
 
 Prototipo funcional que mueve un robot educativo (Yahboom Bitbot con micro:bit) a partir de gestos de la mano reconocidos con una cámara web. Forma parte del trabajo de UTEC - PRIA de Gustavo Farías Parisi.
 
-> Estado: prototipo en desarrollo. Los resultados de este repositorio son **preliminares** (ver la sección "Resultados preliminares"): se obtuvieron con pocas tomas por gesto y todavía no constituyen una evaluación definitiva.
+> Estado: prototipo funcional con una evaluación **preliminar** (ver la sección "Resultados preliminares"). Los datos y los resultados de este repositorio son los del trabajo final: 3.080 muestras en 77 tomas, de 5 personas. Como el autor grabó el 70 % de las tomas, los resultados no constituyen una evaluación definitiva.
 
 ## Cómo funciona
 
@@ -31,11 +31,12 @@ codigo_python/
   captura_gestos.py                 graba muestras de cada gesto
   entrenar_gestos.py                entrena, evalúa y guarda el modelo
   reconocer_en_vivo.py              reconoce en vivo y envía el comando a la micro:bit
-  muestras_gestos.csv               datos de entrenamiento (920 muestras)
-  modelo_gestos.joblib              modelo entrenado con esos datos
+  muestras_gestos.csv               datos de entrenamiento (3.080 muestras, 77 tomas)
+  modelo_gestos.joblib              modelo entrenado con esos datos (MLP)
   resultados_entrenamiento.txt      resultados de la evaluación (texto)
   matriz_confusion.png              matriz de confusión de la evaluación
-  registro_vivo_*.csv               registros de tres sesiones de reconocimiento en vivo
+  registro_vivo_20261127_*.csv      registros de las cinco corridas en vivo de los tiempos de procesamiento
+  latencias_robot_30nov2026.csv     mediciones de latencia de punta a punta (arranque y parada)
 microbit/
   microbit_puente.ts / .hex         placa conectada por USB a la computadora
   microbit_robot.ts / .hex          placa montada en el robot
@@ -51,7 +52,8 @@ Los programas de Python leen y escriben sus archivos (`muestras_gestos.csv`, `mo
 ### Formato de los datos
 
 - `muestras_gestos.csv`: una fila por muestra. Columnas `toma`, `gesto`, `lateralidad` y `f0` a `f62` (los 63 valores del vector: 21 puntos con x, y, z, con la muñeca en el origen y la escala normalizada por la distancia muñeca–base del dedo medio). No contiene imágenes. Una "toma" es una grabación continua de un gesto (40 muestras).
-- `registro_vivo_AAAAMMDD_HHMMSS.csv`: una fila por cuadro de video. Columnas `t_s`, `gesto_cuadro`, `confianza`, `comando`, `cambio`, `ms_mediapipe`, `ms_clasificador` y `ms_cuadro_total`. **No** incluye el gesto que la persona estaba haciendo realmente, así que sirve para tiempos, pero no para medir exactitud.
+- `registro_vivo_AAAAMMDD_HHMMSS.csv`: una fila por cuadro de video. Columnas `t_s`, `gesto_cuadro`, `confianza`, `comando`, `cambio`, `ms_mediapipe`, `ms_clasificador` y `ms_cuadro_total`. **No** incluye el gesto que la persona estaba haciendo realmente, así que sirve para tiempos, pero no para medir exactitud. Los cinco registros incluidos son las cinco corridas del 27 de noviembre de 2026 (9.810 cuadros en total) con las que se calculan los tiempos de procesamiento.
+- `latencias_robot_30nov2026.csv`: una fila por medición de latencia de punta a punta. Columnas `evento` (`arranque` o `parada`), `gesto`, `toma`, `cuadros_entre_pose_completa_y_rueda`, `latencia_ms` y `nota`. Se midió filmando con un celular a 60 cuadros por segundo y contando los cuadros entre el instante en que la mano completa el gesto y el instante en que la rueda empieza o deja de moverse.
 
 ## Documentación para replicar el sistema
 
@@ -92,38 +94,47 @@ Para cargarlas se puede pegar el `.ts` en MakeCode (https://makecode.microbit.or
 
 Se obtienen ejecutando `entrenar_gestos.py` sobre `muestras_gestos.csv`, y están completos en `resultados_entrenamiento.txt` y `matriz_confusion.png`.
 
-**Datos:** 920 muestras en 23 tomas. Hay 3 tomas (120 muestras) por cada gesto de comando y 8 tomas (320 muestras) de "ninguna". Los datos los grabó una sola persona, con un solo equipo. El propio programa advierte que son pocas tomas y que los resultados pueden ser poco confiables.
+**Datos:** 3.080 muestras en 77 tomas (80 tomas numeradas, de las que se descartaron 3 por haber salido mal). Hay 13 tomas (520 muestras) por cada gesto de comando y 12 tomas (480 muestras) de "ninguna". Las grabaron 5 personas con un solo equipo: 54 tomas del autor (el 70 %, 9 por cada clase) y 23 de otras cuatro personas (una toma de cada gesto de comando por persona, 20 en total, y 3 de "ninguna").
 
-**Evaluación:** validación cruzada de 3 pliegues, agrupada por toma, es decir, el modelo se prueba con tomas que no vio al entrenar.
+**Evaluación:** validación cruzada de 5 pliegues, agrupada por toma, es decir, el modelo se prueba con tomas que no vio al entrenar. Como el autor grabó la mayoría de las tomas, esta evaluación no mide con certeza cómo responde el sistema ante una persona nueva.
 
 | Modelo | Exactitud | F1 macro |
 |---|---|---|
-| SVM (RBF) — elegido | 79,3 % | 76,9 % |
-| MLP (64-32) | 74,8 % | 73,4 % |
+| SVM (RBF) | 93,0 % | 92,8 % |
+| MLP (64-32) — elegido | 93,9 % | 93,7 % |
 
-**Por gesto (SVM):**
+El MLP se eligió por tener el mayor F1 macro, pero la diferencia con la SVM es pequeña (0,9 puntos de exactitud), así que los dos modelos son comparables.
+
+**Por gesto (MLP):**
 
 | Gesto | Precisión | Recall |
 |---|---|---|
-| avanzar | 0,98 | 0,84 |
-| detener | 0,58 | 0,89 |
-| retroceder | 0,91 | 1,00 |
-| girar a la derecha | 0,76 | 0,67 |
-| girar a la izquierda | 1,00 | 0,34 |
-| ninguna | 0,80 | 0,88 |
+| avanzar | 0,99 | 0,97 |
+| detener | 0,88 | 1,00 |
+| retroceder | 0,98 | 1,00 |
+| girar a la derecha | 0,96 | 0,96 |
+| girar a la izquierda | 1,00 | 0,85 |
+| ninguna | 0,84 | 0,85 |
 
-**Confusiones principales:** `girar_izquierda` se confunde con `detener` (79 de 120 muestras) y `girar_derecha` con `ninguna` (40 de 120). 8 de las 23 tomas tienen una exactitud menor al 90 %.
+**Confusiones principales:** de los 189 errores, 146 (77 %) terminan en `detener` o `ninguna`, que el programa traduce en detener, de modo que el robot se frena y no se mueve en una dirección equivocada. `girar_izquierda` se confunde con `detener` (38 de 520 muestras) y con `ninguna` (40 de 520). 10 de las 77 tomas tienen una exactitud menor al 90 %.
 
-**Tiempos de procesamiento** (equipo de desarrollo: laptop Sargas T140J del Plan Ceibal, Windows 11):
+**Tiempos de procesamiento** (equipo de desarrollo: laptop de gama baja con procesador Intel Celeron N4500, 8 GB de RAM y Windows 11), calculados a partir de los 9.805 cuadros de las cinco corridas en vivo (sin contar el primer cuadro de cada corrida):
 
-- Predicción del clasificador: mediana 0,93 ms (percentil 95: 2,18 ms).
-- En las tres sesiones en vivo registradas, el procesamiento de un cuadro con una mano visible tuvo una mediana de entre 62 y 69 ms, de los cuales entre 60 y 67 ms corresponden a MediaPipe, con unos 14 a 15 cuadros por segundo.
+- Cuadro completo: mediana 61,3 ms (percentil 95: 74,5 ms), unos 15 cuadros por segundo.
+- MediaPipe: mediana 59,2 ms (percentil 95: 72,6 ms); es el 97 % del tiempo.
+- Clasificador: mediana 0,83 ms (percentil 95: 1,02 ms), con una mano visible.
+- La primera corrida fue la más lenta (12,8 cuadros por segundo) y tuvo picos aislados de hasta 908 ms, cuya causa no se investigó; en las otras cuatro fueron entre 14,9 y 15,6 cuadros por segundo.
 
-Estos tiempos son de procesamiento por cuadro; **no son la latencia de extremo a extremo** (desde el gesto hasta que el robot reacciona), que todavía no se midió.
+**Latencia de punta a punta** (desde que la mano completa el gesto hasta que la rueda del robot arranca o se detiene), medida con un celular a 60 cuadros por segundo, con el robot dado vuelta y sin carga:
+
+- Arranque: mediana 0,33 s (19 mediciones; entre 0,25 y 0,80 s).
+- Parada: mediana 0,62 s (20 mediciones; entre 0,45 y 1,33 s).
+
+Estas pruebas se hicieron con el robot sin apoyarse en el suelo, así que no evalúan el desplazamiento real.
 
 ## Limitaciones conocidas
 
-- Pocas tomas por gesto y una sola persona: los números de arriba no permiten concluir cómo se comportaría el sistema con otras personas, otra luz o otra distancia.
+- El autor grabó el 70 % de las tomas y otras cuatro personas grabaron el resto (una toma de cada gesto de comando por persona): los números de arriba no permiten concluir con certeza cómo se comportaría el sistema con otras personas, otra luz o otra distancia.
 - La clase "ninguna" no es robusta: el clasificador es de conjunto cerrado y una pose que no vio durante el entrenamiento puede asignarse al gesto conocido más parecido.
 - Seguridad: se confirma un cambio de comando solo tras 4 cuadros iguales consecutivos y con confianza mínima de 0,60. Sin mano o con la mano izquierda, el comando es detener. El robot se frena solo si pasa 1 s sin recibir comandos.
 - La etiqueta de lateralidad (`Left`/`Right`) que da MediaPipe depende de la cámara. En el equipo donde se desarrolló, la mano derecha real se reporta como `Left`, por eso `MANO_VALIDA = "Left"` en `gestos_comun.py`. En otra computadora hay que verificarlo mostrando cada mano a la cámara.
@@ -132,8 +143,11 @@ Estos tiempos son de procesamiento por cuadro; **no son la latencia de extremo a
 
 ## Pendiente
 
-- Ampliar las tomas por gesto, con más variedad de condiciones, y volver a evaluar.
-- Definir y medir la latencia de extremo a extremo y la robustez.
+- Evaluar el sistema dejando una persona afuera, con más participantes y más variedad de condiciones.
+- Medir la latencia y la robustez con el robot apoyado en el suelo y con carga.
 - Fijar las versiones exactas de las bibliotecas en `requirements.txt` y completar los datos pendientes del documento técnico (sección 9).
 - Verificar la disponibilidad local de los componentes y actualizar los precios.
-- Elegir la licencia.
+
+## Licencia
+
+Código, datos y documentación se publican bajo la licencia MIT (ver el archivo `LICENSE`).

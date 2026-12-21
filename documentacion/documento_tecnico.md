@@ -1,6 +1,6 @@
 # Documento técnico: sistema de control gestual
 
-Última actualización: 2026-11-18. Este documento forma parte de la documentación de replicación del repositorio.
+Última actualización: diciembre de 2026. Este documento forma parte de la documentación de replicación del repositorio.
 
 ## 1. Qué es el sistema
 
@@ -20,7 +20,7 @@ El desarrollo se hizo en una laptop Sargas T140J del Plan Ceibal, un equipo de g
 | Sistema operativo | Windows 11 | medido |
 | Intérprete | Python 3.12 (se invoca como `py -3.12`) | número de parche por completar |
 | Cámara | Webcam de la laptop, 640 × 480, abierta con OpenCV (DirectShow) | por código |
-| Desempeño medido con `prueba_camara.py` | 11,9 cuadros por segundo; 73,7 ms de MediaPipe por cuadro | medido en la Sargas |
+| Desempeño en el reconocimiento en vivo | Unos 15 cuadros por segundo; 61,3 ms por cuadro (mediana), de los cuales 59,2 ms son de MediaPipe | medido en cinco corridas (9.805 cuadros); ver `README.md` |
 | Micro:bit | Dos placas V1.5 (no V2): una puente por USB y una en el robot | confirmado |
 | Robot | Yahboom Bitbot con la extensión `yahboom_mbit_en` de MakeCode | confirmado |
 
@@ -142,6 +142,7 @@ Estos datos solo se pueden tomar en la laptop de desarrollo; hasta entonces no s
 | Versiones de las bibliotecas | `py -3.12 -m pip list` (anotar mediapipe, opencv-python, numpy, scikit-learn, joblib, matplotlib, pyserial) | por completar |
 | Puerto COM de la micro:bit puente | Mensaje "Micro:bit puente en COM…" al ejecutar `reconocer_en_vivo.py` | por completar |
 | Prueba del sistema en el robot con los cinco gestos | Botones A, B y A+B de la placa del robot, y luego con gestos | realizada |
-| Captura y entrenamiento de los cinco gestos | Sección 7 | realizada, con resultados preliminares (ver `README.md`) |
+| Captura y entrenamiento de los cinco gestos | Sección 7 | realizada: 3.080 muestras en 77 tomas de 5 personas; MLP con 93,9 % de exactitud (resultados preliminares, ver `README.md`) |
 | Prueba con el robot apoyado en el piso | Despejar el lugar y probar un gesto a la vez | realizada: funciona |
-| Latencia de extremo a extremo y robustez | A partir de los `registro_vivo_*.csv` y de pruebas planificadas | por definir el método |
+| Latencia de extremo a extremo | Filmando con un celular y contando cuadros (`latencias_robot_30nov2026.csv`) | realizada: arranque 0,33 s y parada 0,62 s (medianas); ver `README.md` |
+| Robustez ante otras personas y condiciones | Evaluación dejando una persona afuera | por hacer |
